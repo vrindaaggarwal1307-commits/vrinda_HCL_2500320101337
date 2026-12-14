@@ -1,0 +1,48 @@
+table dim_delay_cause
+	lineageTag: 5c2d1e44-5555-4a11-9b22-000000000050
+
+	column cause_code
+		dataType: string
+		lineageTag: 5c2d1e44-5555-4a11-9b22-000000000051
+		summarizeBy: none
+		sourceColumn: cause_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column cause_name
+		dataType: string
+		lineageTag: 5c2d1e44-5555-4a11-9b22-000000000052
+		summarizeBy: none
+		sourceColumn: cause_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column cause_group
+		dataType: string
+		lineageTag: 5c2d1e44-5555-4a11-9b22-000000000053
+		summarizeBy: none
+		sourceColumn: cause_group
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_delay_cause = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(
+				        {
+				            {"NONE", "No delay", "Not delayed"},
+				            {"TRAFFIC", "Traffic congestion", "Rider side"},
+				            {"WEATHER", "Weather (rain, heat)", "Rider side"},
+				            {"RESTAURANT_PREP", "Restaurant preparation delay", "Restaurant side"},
+				            {"RIDER_UNAVAILABLE", "Rider not available", "Rider side"},
+				            {"ADDRESS_ISSUE", "Wrong or hard-to-find address", "Customer side"},
+				            {"PAYMENT_ISSUE", "Payment or app issue", "Platform side"},
+				            {"CANCELLED", "Order cancelled", "Cancelled"}
+				        },
+				        {"cause_code", "cause_name", "cause_group"}
+				    ),
+				    Typed = Table.TransformColumnTypes(Source, {{"cause_code", type text}, {"cause_name", type text}, {"cause_group", type text}})
+				in
+				    Typed
+

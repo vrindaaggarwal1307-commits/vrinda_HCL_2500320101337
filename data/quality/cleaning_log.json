@@ -1,0 +1,21 @@
+{
+  "raw_rows": 5145,
+  "exact_duplicates_removed": 120,
+  "conflicting_duplicates_removed": 25,
+  "orders_after_dedupe": 5000,
+  "rejected_unknown_restaurant": 10,
+  "rejected_unknown_customer": 0,
+  "rejected_invalid_order_timestamp": 20,
+  "delivered_before_ordered": 10,
+  "minutes_corrected_from_timestamps": 23,
+  "zero_or_negative_order_value": 40,
+  "negative_delivery_fee_set_to_zero": 24,
+  "zero_or_negative_items": 12,
+  "rating_out_of_range_set_to_null": 14,
+  "missing_rating_orders": 614,
+  "valid_deliveries": 4696,
+  "very_long_deliveries_flagged": 178,
+  "cancelled_orders": 57,
+  "clean_rows": 4970,
+  "clean_columns": 25
+}

@@ -1,0 +1,21 @@
+relationship 1f0b9c23-6d34-4a01-9a1a-0a1b2c3d4e01
+	fromColumn: fact_orders.restaurant_id
+	toColumn: dim_restaurant.restaurant_id
+
+relationship 1f0b9c23-6d34-4a01-9a1a-0a1b2c3d4e02
+	fromColumn: fact_orders.customer_id
+	toColumn: dim_customer.customer_id
+
+relationship 1f0b9c23-6d34-4a01-9a1a-0a1b2c3d4e03
+	fromColumn: fact_orders.order_date_key
+	toColumn: dim_date.date_key
+
+relationship 1f0b9c23-6d34-4a01-9a1a-0a1b2c3d4e04
+	fromColumn: fact_orders.delay_cause_code
+	toColumn: dim_delay_cause.cause_code
+
+relationship 780e2f39-f947-4a19-811f-7d7ad48eba7b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_customer.signup_date
+	toColumn: LocalDateTable_60df9507-0ea4-40d7-8fc3-2e9721e1af0a.Date
+

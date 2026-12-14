@@ -1,0 +1,95 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "rank_drill",
+  "position": {
+    "x": 640,
+    "y": 360,
+    "z": 17000,
+    "width": 340,
+    "height": 340,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_restaurant"
+                    }
+                  },
+                  "Property": "city"
+                }
+              },
+              "queryRef": "dim_restaurant.city",
+              "nativeQueryRef": "city"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_restaurant"
+                    }
+                  },
+                  "Property": "cuisine"
+                }
+              },
+              "queryRef": "dim_restaurant.cuisine",
+              "nativeQueryRef": "cuisine"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_restaurant"
+                    }
+                  },
+                  "Property": "restaurant_name"
+                }
+              },
+              "queryRef": "dim_restaurant.restaurant_name",
+              "nativeQueryRef": "restaurant_name"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_orders"
+                    }
+                  },
+                  "Property": "Valid Deliveries"
+                }
+              },
+              "queryRef": "fact_orders.Valid Deliveries",
+              "nativeQueryRef": "Valid Deliveries"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'City, cuisine, restaurant drill-down'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

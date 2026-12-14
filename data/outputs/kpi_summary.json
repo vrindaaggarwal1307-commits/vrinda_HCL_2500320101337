@@ -1,0 +1,22 @@
+{
+  "total_orders_clean": 4970,
+  "delivered_orders": 4913,
+  "valid_deliveries": 4696,
+  "cancelled_orders": 57,
+  "cancellation_rate_pct": 1.15,
+  "avg_delivery_minutes": 30.58,
+  "median_delivery_minutes": 29.0,
+  "p90_delivery_minutes": 45.0,
+  "on_time_rate_pct": 72.83,
+  "late_rate_pct": 27.17,
+  "avg_rating": 3.97,
+  "rating_coverage_pct": 88.56,
+  "avg_order_value": 723.19,
+  "gmv": 3396080.26,
+  "restaurants": 40,
+  "customers": 1188,
+  "repeat_customer_rate_pct": 92.13,
+  "very_long_deliveries": 178,
+  "peak_hour": 19,
+  "peak_weekday": "Wednesday"
+}

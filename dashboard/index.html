@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Food Delivery Analysis — Operations Dashboard</title>
+<style>
+  :root {
+    --bg: #0f1419; --panel: #171e26; --panel-2: #1d2630; --line: #2a3542;
+    --text: #e8edf3; --muted: #93a1b1; --accent: #f4a13c; --accent-2: #4fb3a6;
+    --bad: #e2564a; --good: #58b368; --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 14px/1.45 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+  header { padding: 20px 28px 14px; border-bottom: 1px solid var(--line);
+    display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-end; justify-content: space-between; }
+  h1 { margin: 0; font-size: 21px; font-weight: 600; letter-spacing: .2px; }
+  h1 span { color: var(--accent); }
+  .sub { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
+  .filters { display: flex; gap: 12px; flex-wrap: wrap; }
+  .filter { display: flex; flex-direction: column; gap: 4px; }
+  .filter label { font-size: 11px; text-transform: uppercase; letter-spacing: .7px; color: var(--muted); }
+  select { background: var(--panel-2); color: var(--text); border: 1px solid var(--line);
+    border-radius: 7px; padding: 7px 10px; font-size: 13px; min-width: 150px; }
+  select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  main { padding: 18px 28px 40px; }
+  .kpis { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 13px 15px; }
+  .kpi .label { font-size: 11px; text-transform: uppercase; letter-spacing: .7px; color: var(--muted); }
+  .kpi .value { font-size: 25px; font-weight: 600; margin-top: 5px; font-variant-numeric: tabular-nums; }
+  .kpi .value small { font-size: 13px; color: var(--muted); font-weight: 400; }
+  .kpi .hint { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 16px; }
+  .tab { background: none; border: 0; border-bottom: 2px solid transparent; color: var(--muted);
+    padding: 9px 14px; font-size: 13.5px; cursor: pointer; }
+  .tab.active { color: var(--text); border-bottom-color: var(--accent); }
+  .grid { display: grid; gap: 14px; }
+  .grid.two { grid-template-columns: 1.35fr 1fr; }
+  .grid.three { grid-template-columns: repeat(3, 1fr); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 15px 17px; }
+  .card h2 { margin: 0 0 3px; font-size: 14px; font-weight: 600; }
+  .card .cap { color: var(--muted); font-size: 12px; margin-bottom: 12px; }
+  svg { display: block; width: 100%; overflow: visible; }
+  .axis text { fill: var(--muted); font-size: 10.5px; }
+  .axis line { stroke: var(--line); }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th { text-align: left; color: var(--muted); font-weight: 500; font-size: 11px; text-transform: uppercase;
+    letter-spacing: .6px; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  td { padding: 7px 8px; border-bottom: 1px solid rgba(42,53,66,.55); font-variant-numeric: tabular-nums; }
+  tr.clickable { cursor: pointer; }
+  tr.clickable:hover td { background: var(--panel-2); }
+  tr.selected td { background: rgba(244,161,60,.12); }
+  .num { text-align: right; }
+  .pill { display: inline-block; padding: 1px 7px; border-radius: 20px; font-size: 11px; border: 1px solid var(--line); }
+  .pill.good { color: var(--good); border-color: rgba(88,179,104,.4); }
+  .pill.warn { color: var(--accent); border-color: rgba(244,161,60,.4); }
+  .pill.bad { color: var(--bad); border-color: rgba(226,86,74,.4); }
+  .cause-row { display: grid; grid-template-columns: 190px 1fr 62px; gap: 10px; align-items: center;
+    padding: 6px 0; cursor: pointer; border-radius: 6px; }
+  .cause-row:hover { background: var(--panel-2); }
+  .cause-row .name { font-size: 12.5px; }
+  .bar { height: 16px; border-radius: 3px; background: var(--accent); }
+  .cause-row .val { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); font-size: 12px; }
+  .drill { margin-top: 14px; }
+  .drill-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .drill-head .name { font-size: 16px; font-weight: 600; }
+  .drill-head .meta { color: var(--muted); font-size: 12px; }
+  .mini-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 12px 0; }
+  .mini { background: var(--panel-2); border-radius: 8px; padding: 9px 11px; }
+  .mini .label { font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .6px; }
+  .mini .value { font-size: 18px; font-weight: 600; margin-top: 2px; }
+  footer { color: var(--muted); font-size: 11.5px; padding: 0 28px 26px; }
+  @media (max-width: 1100px) {
+    .kpis { grid-template-columns: repeat(3, 1fr); }
+    .grid.two, .grid.three { grid-template-columns: 1fr; }
+    .mini-kpis { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Food Delivery <span>Analysis</span></h1>
+    <div class="sub" id="subtitle">Operations dashboard · project 19</div>
+  </div>
+  <div class="filters">
+    <div class="filter"><label for="f-city">City</label><select id="f-city"></select></div>
+    <div class="filter"><label for="f-cuisine">Cuisine</label><select id="f-cuisine"></select></div>
+    <div class="filter"><label for="f-month">Month</label><select id="f-month"></select></div>
+    <div class="filter"><label for="f-reset">&nbsp;</label><button id="f-reset" class="tab" style="border:1px solid var(--line);border-radius:7px">Reset filters</button></div>
+  </div>
+</header>
+
+<main>
+  <section class="kpis" id="kpis"></section>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-tab="overview">Overview</button>
+    <button class="tab" data-tab="ranking">Restaurant ranking</button>
+    <button class="tab" data-tab="causes">Delay causes</button>
+  </nav>
+
+  <section id="tab-overview">
+    <div class="grid two">
+      <div class="card">
+        <h2>Average delivery time by month</h2>
+        <div class="cap">Bar = minutes (left axis). Line = on-time rate % (right axis).</div>
+        <svg id="chart-trend" height="240"></svg>
+      </div>
+      <div class="card">
+        <h2>Orders by hour of day</h2>
+        <div class="cap">All orders in the current filter. The evening peak drives staffing.</div>
+        <svg id="chart-hours" height="240"></svg>
+      </div>
+    </div>
+    <div class="grid two" style="margin-top:14px">
+      <div class="card">
+        <h2>City performance</h2>
+        <div class="cap">City averages. Click a row to filter the dashboard by that city.</div>
+        <table id="table-city"></table>
+      </div>
+      <div class="card">
+        <h2>Cuisine performance</h2>
+        <div class="cap">Cuisines with a long preparation time lose the most minutes.</div>
+        <table id="table-cuisine"></table>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-ranking" hidden>
+    <div class="grid two">
+      <div class="card">
+        <h2>Top 10 restaurants</h2>
+        <div class="cap">Rule: at least 30 valid deliveries, then rating desc, on-time desc, delivery time asc.</div>
+        <table id="table-top10"></table>
+      </div>
+      <div class="card">
+        <h2>Restaurants to review</h2>
+        <div class="cap">Worst late rate, at least 30 valid deliveries. Click a row to drill down.</div>
+        <table id="table-worst"></table>
+      </div>
+    </div>
+    <div class="card drill" id="drill"></div>
+    <div class="card" style="margin-top:14px">
+      <h2>All restaurants</h2>
+      <div class="cap">Click a row to drill down. Sorted by service score.</div>
+      <div style="max-height:420px;overflow:auto"><table id="table-all"></table></div>
+    </div>
+  </section>
+
+  <section id="tab-causes" hidden>
+    <div class="grid two">
+      <div class="card">
+        <h2>Share of late orders by cause</h2>
+        <div class="cap">Click a cause to filter the restaurants below.</div>
+        <div id="cause-bars" style="margin-top:6px"></div>
+      </div>
+      <div class="card">
+        <h2>Minutes lost by cause</h2>
+        <div class="cap">Late orders × average extra minutes. This is where the delay budget goes.</div>
+        <table id="table-causes"></table>
+      </div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h2 id="cause-rest-title">Restaurants affected</h2>
+      <div class="cap">Late orders for the selected cause, with the average extra minutes.</div>
+      <table id="table-cause-restaurants"></table>
+    </div>
+  </section>
+</main>
+
+<footer id="footer"></footer>
+
+<script src="data.js"></script>
+<script>
+const DATA = window.FD_DATA;
+const COL = Object.fromEntries(DATA.orderColumns.map((c, i) => [c, i]));
+const restById = Object.fromEntries(DATA.restaurants.map(r => [r.id, r]));
+const causeByCode = Object.fromEntries(DATA.causes.map(c => [c.cause_code, c]));
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+const state = { city: "All", cuisine: "All", month: "All", tab: "overview",
+                restaurant: null, cause: null };
+
+/* ---------------------------------------------------------------- helpers */
+const fmt = {
+  int: n => n.toLocaleString("en-IN"),
+  money: n => "₹" + Math.round(n).toLocaleString("en-IN"),
+  pct: n => n.toFixed(1) + "%",
+  min: n => n.toFixed(1) + " min",
+};
+const avg = (arr, f) => arr.length ? arr.reduce((s, x) => s + f(x), 0) / arr.length : NaN;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function filtered() {
+  return DATA.orders.filter(o =>
+    (state.city === "All" || restById[o[COL.restaurant_id]].city === state.city) &&
+    (state.cuisine === "All" || restById[o[COL.restaurant_id]].cuisine === state.cuisine) &&
+    (state.month === "All" || o[COL.month] === Number(state.month)) &&
+    (state.restaurant === null || o[COL.restaurant_id] === state.restaurant) &&
+    (state.cause === null || o[COL.cause] === state.cause));
+}
+
+function metrics(rows) {
+  const valid = rows.filter(o => o[COL.valid] === 1);
+  const rated = valid.filter(o => o[COL.rating_valid] === 1);
+  const delivered = rows.filter(o => o[COL.delivered] === 1);
+  return {
+    orders: rows.length,
+    valid: valid.length,
+    avgMinutes: avg(valid, o => o[COL.minutes]),
+    onTime: valid.length ? 100 * valid.filter(o => o[COL.late] === 0).length / valid.length : NaN,
+    lateRate: valid.length ? 100 * valid.filter(o => o[COL.late] === 1).length / valid.length : NaN,
+    avgRating: rated.length ? avg(rated, o => o[COL.rating]) : NaN,
+    ratingCoverage: valid.length ? 100 * rated.length / valid.length : NaN,
+    gmv: valid.reduce((s, o) => s + o[COL.value], 0),
+    cancelRate: rows.length ? 100 * (rows.length - delivered.length) / rows.length : NaN,
+  };
+}
+
+function groupBy(rows, keyFn) {
+  const map = new Map();
+  rows.forEach(o => {
+    const k = keyFn(o);
+    if (!map.has(k)) map.set(k, []);
+    map.get(k).push(o);
+  });
+  return map;
+}
+
+/* ------------------------------------------------------------------ charts */
+function lineBarChart(svg, labels, bars, line, opts) {
+  const W = svg.clientWidth || 560, H = 240, P = { t: 14, r: 34, b: 26, l: 34 };
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const iw = W - P.l - P.r, ih = H - P.t - P.b;
+  const maxBar = Math.max(...bars, 1) * 1.15, maxLine = 100;
+  const bw = iw / labels.length;
+  let s = "";
+  for (let g = 0; g <= 3; g++) {
+    const y = P.t + ih * g / 3;
+    s += `<line x1="${P.l}" x2="${W - P.r}" y1="${y}" y2="${y}" stroke="#2a3542" stroke-dasharray="2 4"/>`;
+    s += `<text x="${P.l - 7}" y="${y + 3}" text-anchor="end" fill="#93a1b1" font-size="10">${Math.round(maxBar * (1 - g / 3))}</text>`;
+  }
+  bars.forEach((v, i) => {
+    const h = ih * v / maxBar;
+    const x = P.l + bw * i + bw * 0.22;
+    s += `<rect x="${x}" y="${P.t + ih - h}" width="${bw * 0.56}" height="${h}" rx="2" fill="#f4a13c" opacity=".85"><title>${labels[i]}: ${v.toFixed(1)} min</title></rect>`;
+  });
+  labels.forEach((l, i) => {
+    s += `<text x="${P.l + bw * i + bw / 2}" y="${H - 8}" text-anchor="middle" fill="#93a1b1" font-size="10">${l}</text>`;
+  });
+  const pts = line.map((v, i) => [P.l + bw * i + bw / 2, P.t + ih * (1 - v / maxLine)]);
+  s += `<polyline fill="none" stroke="#4fb3a6" stroke-width="2" points="${pts.map(p => p.join(",")).join(" ")}"/>`;
+  pts.forEach((p, i) => {
+    s += `<circle cx="${p[0]}" cy="${p[1]}" r="2.6" fill="#4fb3a6"><title>On-time ${line[i].toFixed(1)}%</title></circle>`;
+  });
+  [0, 50, 100].forEach(v => {
+    const y = P.t + ih * (1 - v / maxLine);
+    s += `<text x="${W - P.r + 6}" y="${y + 3}" fill="#93a1b1" font-size="10">${v}%</text>`;
+  });
+  svg.innerHTML = s;
+}
+
+function barChart(svg, labels, values, unit) {
+  const W = svg.clientWidth || 560, H = 240, P = { t: 14, r: 12, b: 26, l: 34 };
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const iw = W - P.l - P.r, ih = H - P.t - P.b;
+  const max = Math.max(...values, 1) * 1.12, bw = iw / labels.length;
+  let s = "";
+  for (let g = 0; g <= 3; g++) {
+    const y = P.t + ih * g / 3;
+    s += `<line x1="${P.l}" x2="${W - P.r}" y1="${y}" y2="${y}" stroke="#2a3542" stroke-dasharray="2 4"/>`;
+    s += `<text x="${P.l - 7}" y="${y + 3}" text-anchor="end" fill="#93a1b1" font-size="10">${Math.round(max * (1 - g / 3))}</text>`;
+  }
+  values.forEach((v, i) => {
+    const h = ih * v / max;
+    s += `<rect x="${P.l + bw * i + bw * 0.18}" y="${P.t + ih - h}" width="${bw * 0.64}" height="${h}" rx="2" fill="#4fb3a6" opacity=".9"><title>${labels[i]}: ${fmt.int(v)} ${unit}</title></rect>`;
+  });
+  labels.forEach((l, i) => {
+    if (labels.length <= 13 || i % 2 === 0)
+      s += `<text x="${P.l + bw * i + bw / 2}" y="${H - 8}" text-anchor="middle" fill="#93a1b1" font-size="10">${l}</text>`;
+  });
+  svg.innerHTML = s;
+}
+
+/* -------------------------------------------------------------------- KPI */
+function renderKpis(rows) {
+  const m = metrics(rows);
+  const cards = [
+    ["Valid deliveries", fmt.int(m.valid), `${fmt.pct(100 * m.valid / Math.max(m.orders, 1))} of ${fmt.int(m.orders)} orders`],
+    ["Avg delivery time", fmt.min(m.avgMinutes), "excludes > 120 min"],
+    ["On-time rate", fmt.pct(m.onTime), "within promised time"],
+    ["Avg rating", m.avgRating.toFixed(2) + " / 5", `coverage ${fmt.pct(m.ratingCoverage)}`],
+    ["GMV", fmt.money(m.gmv), "net order value"],
+    ["Cancellation", fmt.pct(m.cancelRate), "of all orders"],
+  ];
+  document.getElementById("kpis").innerHTML = cards.map(([l, v, h]) =>
+    `<div class="kpi"><div class="label">${l}</div><div class="value">${v}</div><div class="hint">${h}</div></div>`).join("");
+}
+
+/* --------------------------------------------------------------- overview */
+function renderOverview(rows) {
+  const valid = rows.filter(o => o[COL.valid] === 1);
+  const byMonth = groupBy(valid, o => o[COL.month]);
+  const labels = [], bars = [], line = [];
+  for (let m = 1; m <= 12; m++) {
+    const g = byMonth.get(m) || [];
+    labels.push(MONTHS[m - 1]);
+    bars.push(g.length ? avg(g, o => o[COL.minutes]) : 0);
+    line.push(g.length ? 100 * g.filter(o => o[COL.late] === 0).length / g.length : 0);
+  }
+  lineBarChart(document.getElementById("chart-trend"), labels, bars, line);
+
+  const byHour = groupBy(rows, o => o[COL.hour]);
+  const hours = [], counts = [];
+  for (let h = 6; h <= 23; h++) { hours.push(String(h).padStart(2, "0")); counts.push((byHour.get(h) || []).length); }
+  barChart(document.getElementById("chart-hours"), hours, counts, "orders");
+
+  const cities = [...new Set(DATA.restaurants.map(r => r.city))].sort();
+  let html = `<tr><th>City</th><th class="num">Orders</th><th class="num">Avg min</th><th class="num">On-time</th><th class="num">Rating</th></tr>`;
+  cities.forEach(city => {
+    const g = rows.filter(o => restById[o[COL.restaurant_id]].city === city);
+    const m = metrics(g);
+    if (!m.valid) return;
+    const cls = m.onTime >= 75 ? "good" : m.onTime >= 68 ? "warn" : "bad";
+    html += `<tr class="clickable" data-city="${esc(city)}"><td>${esc(city)}</td>
+      <td class="num">${fmt.int(m.valid)}</td><td class="num">${m.avgMinutes.toFixed(1)}</td>
+      <td class="num"><span class="pill ${cls}">${fmt.pct(m.onTime)}</span></td>
+      <td class="num">${m.avgRating.toFixed(2)}</td></tr>`;
+  });
+  document.getElementById("table-city").innerHTML = html;
+
+  const cuisines = [...new Set(DATA.restaurants.map(r => r.cuisine))].sort();
+  html = `<tr><th>Cuisine</th><th class="num">Orders</th><th class="num">Avg min</th><th class="num">On-time</th><th class="num">Rating</th></tr>`;
+  cuisines.forEach(cui => {
+    const g = rows.filter(o => restById[o[COL.restaurant_id]].cuisine === cui);
+    const m = metrics(g);
+    if (!m.valid) return;
+    html += `<tr><td>${esc(cui)}</td><td class="num">${fmt.int(m.valid)}</td>
+      <td class="num">${m.avgMinutes.toFixed(1)}</td><td class="num">${fmt.pct(m.onTime)}</td>
+      <td class="num">${m.avgRating.toFixed(2)}</td></tr>`;
+  });
+  document.getElementById("table-cuisine").innerHTML = html;
+
+  document.querySelectorAll("#table-city tr.clickable").forEach(tr => {
+    tr.onclick = () => { state.city = tr.dataset.city; document.getElementById("f-city").value = state.city; render(); };
+  });
+}
+
+/* ---------------------------------------------------------------- ranking */
+function restaurantRows(rows) {
+  const byRest = groupBy(rows, o => o[COL.restaurant_id]);
+  const out = [];
+  byRest.forEach((g, rid) => {
+    const m = metrics(g);
+    if (!m.valid) return;
+    out.push({ rid, ...m, name: restById[rid].name, city: restById[rid].city, cuisine: restById[rid].cuisine,
+      score: 0.45 * ((m.avgRating - 1) / 4 * 100) + 0.35 * m.onTime + 0.2 * Math.max(0, Math.min(100, (75 - m.avgMinutes) / 50 * 100)) });
+  });
+  return out;
+}
+
+function renderRanking(rows) {
+  const list = restaurantRows(rows);
+  const eligible = list.filter(r => r.valid >= 30).sort((a, b) =>
+    b.avgRating - a.avgRating || b.onTime - a.onTime || a.avgMinutes - b.avgMinutes || a.rid.localeCompare(b.rid));
+  let html = `<tr><th>#</th><th>Restaurant</th><th>City</th><th class="num">Rating</th><th class="num">Avg min</th><th class="num">On-time</th><th class="num">Orders</th></tr>`;
+  eligible.slice(0, 10).forEach((r, i) => {
+    html += `<tr class="clickable ${state.restaurant === r.rid ? "selected" : ""}" data-rid="${r.rid}">
+      <td>${i + 1}</td><td>${esc(r.name)}</td><td>${esc(r.city)}</td>
+      <td class="num">${r.avgRating.toFixed(2)}</td><td class="num">${r.avgMinutes.toFixed(1)}</td>
+      <td class="num">${fmt.pct(r.onTime)}</td><td class="num">${fmt.int(r.valid)}</td></tr>`;
+  });
+  document.getElementById("table-top10").innerHTML = html;
+
+  const worst = [...list].filter(r => r.valid >= 30).sort((a, b) => b.lateRate - a.lateRate).slice(0, 10);
+  html = `<tr><th>Restaurant</th><th>City</th><th class="num">Late %</th><th class="num">Avg min</th><th class="num">Orders</th></tr>`;
+  worst.forEach(r => {
+    html += `<tr class="clickable ${state.restaurant === r.rid ? "selected" : ""}" data-rid="${r.rid}">
+      <td>${esc(r.name)}</td><td>${esc(r.city)}</td>
+      <td class="num"><span class="pill bad">${fmt.pct(r.lateRate)}</span></td>
+      <td class="num">${r.avgMinutes.toFixed(1)}</td><td class="num">${fmt.int(r.valid)}</td></tr>`;
+  });
+  document.getElementById("table-worst").innerHTML = html;
+
+  const all = [...list].sort((a, b) => b.score - a.score);
+  html = `<tr><th>Restaurant</th><th>City</th><th>Cuisine</th><th class="num">Rating</th><th class="num">Avg min</th><th class="num">On-time</th><th class="num">Orders</th><th class="num">Score</th></tr>`;
+  all.forEach(r => {
+    html += `<tr class="clickable ${state.restaurant === r.rid ? "selected" : ""}" data-rid="${r.rid}">
+      <td>${esc(r.name)}</td><td>${esc(r.city)}</td><td>${esc(r.cuisine)}</td>
+      <td class="num">${r.avgRating.toFixed(2)}</td><td class="num">${r.avgMinutes.toFixed(1)}</td>
+      <td class="num">${fmt.pct(r.onTime)}</td><td class="num">${fmt.int(r.valid)}</td>
+      <td class="num">${r.score.toFixed(1)}</td></tr>`;
+  });
+  document.getElementById("table-all").innerHTML = html;
+
+  document.querySelectorAll("tr[data-rid]").forEach(tr => {
+    tr.onclick = () => {
+      state.restaurant = state.restaurant === tr.dataset.rid ? null : tr.dataset.rid;
+      render();
+      document.getElementById("drill").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    };
+  });
+
+  renderDrill(rows);
+}
+
+function renderDrill(rows) {
+  const el = document.getElementById("drill");
+  if (!state.restaurant) {
+    el.innerHTML = `<div class="cap" style="margin:0">Select a restaurant in either table to see its detail, its monthly trend and its delay mix (drill-down).</div>`;
+    return;
+  }
+  const rid = state.restaurant, meta = restById[rid];
+  const g = rows.filter(o => o[COL.restaurant_id] === rid);
+  const m = metrics(g);
+  const byMonth = groupBy(g.filter(o => o[COL.valid] === 1), o => o[COL.month]);
+  const labels = [], bars = [];
+  for (let mo = 1; mo <= 12; mo++) {
+    const gg = byMonth.get(mo) || [];
+    if (!gg.length) continue;
+    labels.push(MONTHS[mo - 1]); bars.push(avg(gg, o => o[COL.minutes]));
+  }
+  const late = g.filter(o => o[COL.valid] === 1 && o[COL.late] === 1);
+  const byCause = groupBy(late, o => o[COL.cause]);
+  let causesHtml = "";
+  [...byCause.entries()].sort((a, b) => b[1].length - a[1].length).forEach(([code, gg]) => {
+    causesHtml += `<tr><td>${esc(causeByCode[code].cause_name)}</td><td class="num">${gg.length}</td>
+      <td class="num">${avg(gg, o => o[COL.minutes] - o[COL.promised]).toFixed(1)} min</td></tr>`;
+  });
+  el.innerHTML = `
+    <div class="drill-head">
+      <div><div class="name">${esc(meta.name)}</div>
+        <div class="meta">${esc(meta.city)} · ${esc(meta.cuisine)} · ${esc(meta.price)} · ${fmt.int(m.valid)} valid deliveries</div></div>
+      <button class="tab" id="drill-close" style="border:1px solid var(--line);border-radius:7px">Clear drill-down</button>
+    </div>
+    <div class="mini-kpis">
+      <div class="mini"><div class="label">Avg delivery</div><div class="value">${m.avgMinutes.toFixed(1)} min</div></div>
+      <div class="mini"><div class="label">On-time</div><div class="value">${fmt.pct(m.onTime)}</div></div>
+      <div class="mini"><div class="label">Avg rating</div><div class="value">${m.avgRating.toFixed(2)}</div></div>
+      <div class="mini"><div class="label">GMV</div><div class="value">${fmt.money(m.gmv)}</div></div>
+    </div>
+    <div class="grid two">
+      <div><div class="cap">Average delivery time by month (drill level: month)</div><svg id="drill-trend" height="170"></svg></div>
+      <div><div class="cap">Late orders by cause</div><table>
+        <tr><th>Cause</th><th class="num">Late</th><th class="num">Avg delay</th></tr>${causesHtml || '<tr><td colspan="3" style="color:#93a1b1">No late orders</td></tr>'}
+      </table></div>
+    </div>`;
+  lineBarChart(document.getElementById("drill-trend"), labels, bars, labels.map(() => 0), {});
+  document.getElementById("drill-close").onclick = () => { state.restaurant = null; render(); };
+}
+
+/* ----------------------------------------------------------------- causes */
+function renderCauses(rows) {
+  const valid = rows.filter(o => o[COL.valid] === 1);
+  const late = valid.filter(o => o[COL.late] === 1);
+  const byCause = groupBy(late, o => o[COL.cause]);
+  const entries = DATA.causes.map(c => {
+    const g = byCause.get(c.cause_code) || [];
+    return { ...c, late: g.length, extra: g.length ? avg(g, o => o[COL.minutes] - o[COL.promised]) : 0,
+             orders: valid.filter(o => o[COL.cause] === c.cause_code).length };
+  }).filter(c => c.late > 0).sort((a, b) => b.late - a.late);
+
+  const max = Math.max(...entries.map(e => e.late), 1);
+  document.getElementById("cause-bars").innerHTML = entries.map(e => `
+    <div class="cause-row" data-cause="${e.cause_code}" style="${state.cause === e.cause_code ? "background:rgba(244,161,60,.12)" : ""}">
+      <div class="name">${esc(e.cause_name)}</div>
+      <div><div class="bar" style="width:${100 * e.late / max}%"></div></div>
+      <div class="val">${fmt.pct(100 * e.late / Math.max(late.length, 1))}</div>
+    </div>`).join("");
+
+  const totalLost = entries.reduce((s, e) => s + e.late * e.extra, 0);
+  let html = `<tr><th>Cause</th><th class="num">Late</th><th class="num">Avg extra</th><th class="num">Minutes lost</th></tr>`;
+  entries.forEach(e => {
+    html += `<tr class="clickable" data-cause="${e.cause_code}"><td>${esc(e.cause_name)}</td>
+      <td class="num">${fmt.int(e.late)}</td><td class="num">${e.extra.toFixed(1)}</td>
+      <td class="num">${fmt.int(e.late * e.extra)}</td></tr>`;
+  });
+  html += `<tr><td><strong>Total</strong></td><td class="num">${fmt.int(late.length)}</td><td></td><td class="num"><strong>${fmt.int(totalLost)}</strong></td></tr>`;
+  document.getElementById("table-causes").innerHTML = html;
+
+  const cause = state.cause ? causeByCode[state.cause] : null;
+  document.getElementById("cause-rest-title").textContent = cause
+    ? `Restaurants affected by: ${cause.cause_name}` : "Restaurants affected — click a cause above";
+  const lateRows = cause ? late.filter(o => o[COL.cause] === cause.cause_code) : late;
+  const byRest = groupBy(lateRows, o => o[COL.restaurant_id]);
+  const ranking = [...byRest.entries()].map(([rid, g]) => ({
+    rid, name: restById[rid].name, city: restById[rid].city, late: g.length,
+    extra: avg(g, o => o[COL.minutes] - o[COL.promised]),
+  })).sort((a, b) => b.late - a.late).slice(0, 12);
+  html = `<tr><th>Restaurant</th><th>City</th><th class="num">Late orders</th><th class="num">Avg delay</th></tr>`;
+  ranking.forEach(r => {
+    html += `<tr class="clickable" data-rid="${r.rid}"><td>${esc(r.name)}</td><td>${esc(r.city)}</td>
+      <td class="num">${fmt.int(r.late)}</td><td class="num">${r.extra.toFixed(1)} min</td></tr>`;
+  });
+  document.getElementById("table-cause-restaurants").innerHTML = html;
+
+  document.querySelectorAll("#cause-bars .cause-row, #table-causes tr[data-cause]").forEach(el => {
+    el.onclick = () => {
+      state.cause = state.cause === el.dataset.cause ? null : el.dataset.cause;
+      state.tab = "causes";
+      render();
+    };
+  });
+  document.querySelectorAll("#table-cause-restaurants tr[data-rid]").forEach(tr => {
+    tr.onclick = () => { state.restaurant = tr.dataset.rid; state.tab = "ranking"; render(); };
+  });
+}
+
+/* ----------------------------------------------------------------- render */
+function render() {
+  const rows = filtered();
+  renderKpis(rows);
+
+  document.querySelectorAll("#tabs .tab").forEach(t =>
+    t.classList.toggle("active", t.dataset.tab === state.tab));
+  ["overview", "ranking", "causes"].forEach(t => {
+    document.getElementById("tab-" + t).hidden = t !== state.tab;
+  });
+
+  if (state.tab === "overview") renderOverview(rows);
+  if (state.tab === "ranking") renderRanking(rows);
+  if (state.tab === "causes") renderCauses(rows);
+
+  const bits = [];
+  if (state.city !== "All") bits.push(state.city);
+  if (state.cuisine !== "All") bits.push(state.cuisine);
+  if (state.month !== "All") bits.push(MONTHS[Number(state.month) - 1]);
+  if (state.restaurant) bits.push(restById[state.restaurant].name);
+  if (state.cause) bits.push(causeByCode[state.cause].cause_name);
+  document.getElementById("subtitle").textContent =
+    `Operations dashboard · project 19 · ${bits.length ? "filter: " + bits.join(" / ") : "all data"}`;
+}
+
+function init() {
+  const cities = ["All", ...new Set(DATA.restaurants.map(r => r.city))].sort();
+  const cuisines = ["All", ...new Set(DATA.restaurants.map(r => r.cuisine))].sort();
+  const fill = (id, values, label) => {
+    const sel = document.getElementById(id);
+    sel.innerHTML = values.map(v => `<option value="${v}">${v === "All" ? `All ${label}` : esc(v)}</option>`).join("");
+    sel.onchange = () => { state[id === "f-city" ? "city" : id === "f-cuisine" ? "cuisine" : "month"] = sel.value; render(); };
+  };
+  fill("f-city", cities, "cities");
+  fill("f-cuisine", cuisines, "cuisines");
+  document.getElementById("f-month").innerHTML =
+    `<option value="All">All months</option>` + MONTHS.map((m, i) => `<option value="${i + 1}">${m}</option>`).join("");
+  document.getElementById("f-month").onchange = e => { state.month = e.target.value; render(); };
+  document.getElementById("f-reset").onclick = () => {
+    state.city = "All"; state.cuisine = "All"; state.month = "All";
+    state.restaurant = null; state.cause = null;
+    document.getElementById("f-city").value = "All";
+    document.getElementById("f-cuisine").value = "All";
+    document.getElementById("f-month").value = "All";
+    render();
+  };
+  document.querySelectorAll("#tabs .tab").forEach(t => t.onclick = () => { state.tab = t.dataset.tab; render(); });
+  window.addEventListener("resize", () => render());
+  document.getElementById("footer").textContent =
+    `Source: ${DATA.source} · ${fmt.int(DATA.orders.length)} cleaned orders · built ${DATA.generated} · ` +
+    `browser preview of the Power BI report (powerbi/FoodDeliveryAnalytics.pbip)`;
+  render();
+}
+
+init();
+</script>
+</body>
+</html>

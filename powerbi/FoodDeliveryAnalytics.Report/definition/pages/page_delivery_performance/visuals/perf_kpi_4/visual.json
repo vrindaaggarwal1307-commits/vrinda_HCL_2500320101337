@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "perf_kpi_4",
+  "position": {
+    "x": 1024,
+    "y": 20,
+    "z": 24000,
+    "width": 240,
+    "height": 96,
+    "tabOrder": 24000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_orders"
+                    }
+                  },
+                  "Property": "Avg Extra Minutes When Late"
+                }
+              },
+              "queryRef": "fact_orders.Avg Extra Minutes When Late",
+              "nativeQueryRef": "Avg Extra Minutes When Late"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Avg Extra Minutes When Late'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

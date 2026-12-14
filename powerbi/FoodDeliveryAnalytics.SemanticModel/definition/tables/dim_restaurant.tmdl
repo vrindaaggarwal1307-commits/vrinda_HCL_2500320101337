@@ -1,0 +1,129 @@
+table dim_restaurant
+	lineageTag: 5c2d1e44-2222-4a11-9b22-000000000002
+
+	column restaurant_id
+		dataType: string
+		lineageTag: 5c2d1e44-2222-4a11-9b22-000000000003
+		summarizeBy: none
+		sourceColumn: restaurant_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column restaurant_name
+		dataType: string
+		lineageTag: 5c2d1e44-2222-4a11-9b22-000000000004
+		summarizeBy: none
+		sourceColumn: restaurant_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 5c2d1e44-2222-4a11-9b22-000000000005
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column cuisine
+		dataType: string
+		lineageTag: 5c2d1e44-2222-4a11-9b22-000000000006
+		summarizeBy: none
+		sourceColumn: cuisine
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_band
+		dataType: string
+		lineageTag: 5c2d1e44-2222-4a11-9b22-000000000007
+		summarizeBy: none
+		sourceColumn: price_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_band_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 5c2d1e44-2222-4a11-9b22-000000000008
+		summarizeBy: sum
+		sourceColumn: price_band_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column quality_score_reference
+		dataType: double
+		formatString: 0.00
+		lineageTag: 5c2d1e44-2222-4a11-9b22-000000000009
+		summarizeBy: none
+		sourceColumn: quality_score_reference
+
+		annotation SummarizationSetBy = Automatic
+
+	hierarchy 'Restaurant levels'
+		lineageTag: 5c2d1e44-2222-4a11-9b22-000000000010
+
+		level City
+			lineageTag: 5c2d1e44-2222-4a11-9b22-000000000011
+			column: city
+
+		level Cuisine
+			lineageTag: 5c2d1e44-2222-4a11-9b22-000000000012
+			column: cuisine
+
+		level Restaurant
+			lineageTag: 5c2d1e44-2222-4a11-9b22-000000000013
+			column: restaurant_name
+
+	partition dim_restaurant = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(
+				        {
+				            {"R01", "Punjabi Tadka", "Bengaluru", "North Indian", "Mid", 2, 4.46},
+				            {"R02", "Delhi Darbar", "Mumbai", "North Indian", "Mid", 2, 3.96},
+				            {"R03", "Tandoor Trail", "Delhi", "North Indian", "Mid", 2, 4.59},
+				            {"R04", "Masala Junction", "Hyderabad", "North Indian", "Mid", 2, 4.35},
+				            {"R05", "Curry Leaf Kitchen", "Pune", "North Indian", "Mid", 2, 3.44},
+				            {"R06", "Dosa Plaza", "Chennai", "South Indian", "Budget", 1, 4.76},
+				            {"R07", "Udupi Sagar", "Bengaluru", "South Indian", "Budget", 1, 4.44},
+				            {"R08", "Idli Express", "Mumbai", "South Indian", "Budget", 1, 4.48},
+				            {"R09", "Chettinad Corner", "Delhi", "South Indian", "Budget", 1, 3.49},
+				            {"R10", "Filter Coffee House", "Hyderabad", "South Indian", "Budget", 1, 3.98},
+				            {"R11", "Wok This Way", "Pune", "Chinese", "Mid", 2, 3.86},
+				            {"R12", "Golden Dragon", "Chennai", "Chinese", "Mid", 2, 4.69},
+				            {"R13", "Szechuan Street", "Bengaluru", "Chinese", "Mid", 2, 4.27},
+				            {"R14", "Noodle Nest", "Mumbai", "Chinese", "Mid", 2, 4.53},
+				            {"R15", "Chopstick Lane", "Delhi", "Chinese", "Mid", 2, 3.97},
+				            {"R16", "Hyderabad House", "Hyderabad", "Biryani", "Mid", 2, 3.64},
+				            {"R17", "Biryani Blues", "Pune", "Biryani", "Mid", 2, 4.13},
+				            {"R18", "Dum Pukht", "Chennai", "Biryani", "Mid", 2, 3.4},
+				            {"R19", "Potful Biryani", "Bengaluru", "Biryani", "Mid", 2, 4.54},
+				            {"R20", "Nawabi Kitchen", "Mumbai", "Biryani", "Mid", 2, 4.25},
+				            {"R21", "Napoli Slice", "Delhi", "Pizza", "Premium", 3, 4.44},
+				            {"R22", "Pizza Piazza", "Hyderabad", "Pizza", "Premium", 3, 3.83},
+				            {"R23", "Crust & Co", "Pune", "Pizza", "Premium", 3, 4.76},
+				            {"R24", "Brick Oven", "Chennai", "Pizza", "Premium", 3, 4.64},
+				            {"R25", "Cheese Wheel", "Bengaluru", "Pizza", "Premium", 3, 4.47},
+				            {"R26", "Burger Barn", "Mumbai", "Burgers", "Mid", 2, 3.59},
+				            {"R27", "Patty Palace", "Delhi", "Burgers", "Mid", 2, 4.0},
+				            {"R28", "Grill & Bun", "Hyderabad", "Burgers", "Mid", 2, 3.37},
+				            {"R29", "Smash Stack", "Pune", "Burgers", "Mid", 2, 3.53},
+				            {"R30", "Big Bite Burgers", "Chennai", "Burgers", "Mid", 2, 4.32},
+				            {"R31", "Sweet Tooth", "Bengaluru", "Desserts", "Budget", 1, 4.42},
+				            {"R32", "Sugar Rush", "Mumbai", "Desserts", "Budget", 1, 4.75},
+				            {"R33", "Cake Cart", "Delhi", "Desserts", "Budget", 1, 3.79},
+				            {"R34", "Frozen Scoop", "Hyderabad", "Desserts", "Budget", 1, 3.86},
+				            {"R35", "Mithai House", "Pune", "Desserts", "Budget", 1, 4.0},
+				            {"R36", "Green Bowl", "Chennai", "Healthy", "Premium", 3, 3.58},
+				            {"R37", "Salad Studio", "Bengaluru", "Healthy", "Premium", 3, 3.49},
+				            {"R38", "Quinoa Kitchen", "Mumbai", "Healthy", "Premium", 3, 4.01},
+				            {"R39", "Protein Plate", "Delhi", "Healthy", "Premium", 3, 3.64},
+				            {"R40", "Fit Meal Co", "Hyderabad", "Healthy", "Premium", 3, 4.3}
+				        },
+				        {"restaurant_id", "restaurant_name", "city", "cuisine", "price_band", "price_band_rank", "quality_score_reference"}
+				    ),
+				    Typed = Table.TransformColumnTypes(Source, {{"restaurant_id", type text}, {"restaurant_name", type text}, {"city", type text}, {"cuisine", type text}, {"price_band", type text}, {"price_band_rank", Int64.Type}, {"quality_score_reference", type number}})
+				in
+				    Typed
+

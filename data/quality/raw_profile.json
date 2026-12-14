@@ -1,0 +1,61 @@
+{
+  "raw_rows": 5145,
+  "distinct_order_ids": 5000,
+  "exact_duplicate_rows": 120,
+  "duplicate_order_id_rows": 145,
+  "conflicting_duplicate_order_ids": 25,
+  "missing_rating": 620,
+  "rating_out_of_range": 16,
+  "invalid_order_ts": 20,
+  "invalid_delivered_ts": 0,
+  "delivered_before_ordered": 11,
+  "very_long_delivery": 181,
+  "zero_or_negative_value": 41,
+  "negative_delivery_fee": 27,
+  "zero_or_negative_items": 12,
+  "cancelled_orders": 58,
+  "missing_rating_on_cancelled": 58,
+  "unknown_restaurant_rows": 10,
+  "unknown_customer_rows": 0,
+  "minutes_timestamp_mismatch": 36,
+  "null_counts": {
+    "order_id": 0,
+    "restaurant_id": 0,
+    "customer_id": 0,
+    "order_ts": 0,
+    "delivered_ts": 58,
+    "promised_minutes": 0,
+    "delivery_minutes": 58,
+    "rating": 620,
+    "order_value": 0,
+    "delivery_fee": 0,
+    "discount_amount": 0,
+    "payment_method": 0,
+    "order_status": 0,
+    "distance_km": 0,
+    "items_count": 0,
+    "delay_cause": 0
+  },
+  "duplicate_rows_example": [
+    {
+      "order_id": "ORD100023",
+      "order_value": 638.36,
+      "delivery_minutes": 27.0
+    },
+    {
+      "order_id": "ORD100023",
+      "order_value": 638.36,
+      "delivery_minutes": 27.0
+    },
+    {
+      "order_id": "ORD100029",
+      "order_value": 711.8,
+      "delivery_minutes": 38.0
+    },
+    {
+      "order_id": "ORD100029",
+      "order_value": 711.8,
+      "delivery_minutes": 38.0
+    }
+  ]
+}

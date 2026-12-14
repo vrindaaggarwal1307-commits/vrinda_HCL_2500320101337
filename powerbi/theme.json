@@ -1,0 +1,31 @@
+{
+  "name": "Food Delivery Operations",
+  "dataColors": ["#F4A13C", "#4FB3A6", "#E2564A", "#58B368", "#8B7CD8", "#5B8DEF", "#C9A227", "#93A1B1"],
+  "background": "#0F1419",
+  "foreground": "#E8EDF3",
+  "tableAccent": "#F4A13C",
+  "good": "#58B368",
+  "neutral": "#F4A13C",
+  "bad": "#E2564A",
+  "textClasses": {
+    "title": { "fontSize": 14, "fontFace": "Segoe UI Semibold", "color": "#E8EDF3" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#93A1B1" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#93A1B1" },
+    "callout": { "fontSize": 26, "fontFace": "Segoe UI Semibold", "color": "#E8EDF3" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#171E26" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#2A3542" } }, "radius": 8 }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#E8EDF3" } }, "alignment": "left" }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0F1419" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#0F1419" } }, "transparency": 0 }]
+      }
+    }
+  }
+}

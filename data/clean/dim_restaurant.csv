@@ -1,0 +1,41 @@
+restaurant_id,restaurant_name,city,cuisine,price_band,quality_score_reference,price_band_rank
+R01,Punjabi Tadka,Bengaluru,North Indian,Mid,4.46,2
+R02,Delhi Darbar,Mumbai,North Indian,Mid,3.96,2
+R03,Tandoor Trail,Delhi,North Indian,Mid,4.59,2
+R04,Masala Junction,Hyderabad,North Indian,Mid,4.35,2
+R05,Curry Leaf Kitchen,Pune,North Indian,Mid,3.44,2
+R06,Dosa Plaza,Chennai,South Indian,Budget,4.76,1
+R07,Udupi Sagar,Bengaluru,South Indian,Budget,4.44,1
+R08,Idli Express,Mumbai,South Indian,Budget,4.48,1
+R09,Chettinad Corner,Delhi,South Indian,Budget,3.49,1
+R10,Filter Coffee House,Hyderabad,South Indian,Budget,3.98,1
+R11,Wok This Way,Pune,Chinese,Mid,3.86,2
+R12,Golden Dragon,Chennai,Chinese,Mid,4.69,2
+R13,Szechuan Street,Bengaluru,Chinese,Mid,4.27,2
+R14,Noodle Nest,Mumbai,Chinese,Mid,4.53,2
+R15,Chopstick Lane,Delhi,Chinese,Mid,3.97,2
+R16,Hyderabad House,Hyderabad,Biryani,Mid,3.64,2
+R17,Biryani Blues,Pune,Biryani,Mid,4.13,2
+R18,Dum Pukht,Chennai,Biryani,Mid,3.4,2
+R19,Potful Biryani,Bengaluru,Biryani,Mid,4.54,2
+R20,Nawabi Kitchen,Mumbai,Biryani,Mid,4.25,2
+R21,Napoli Slice,Delhi,Pizza,Premium,4.44,3
+R22,Pizza Piazza,Hyderabad,Pizza,Premium,3.83,3
+R23,Crust & Co,Pune,Pizza,Premium,4.76,3
+R24,Brick Oven,Chennai,Pizza,Premium,4.64,3
+R25,Cheese Wheel,Bengaluru,Pizza,Premium,4.47,3
+R26,Burger Barn,Mumbai,Burgers,Mid,3.59,2
+R27,Patty Palace,Delhi,Burgers,Mid,4.0,2
+R28,Grill & Bun,Hyderabad,Burgers,Mid,3.37,2
+R29,Smash Stack,Pune,Burgers,Mid,3.53,2
+R30,Big Bite Burgers,Chennai,Burgers,Mid,4.32,2
+R31,Sweet Tooth,Bengaluru,Desserts,Budget,4.42,1
+R32,Sugar Rush,Mumbai,Desserts,Budget,4.75,1
+R33,Cake Cart,Delhi,Desserts,Budget,3.79,1
+R34,Frozen Scoop,Hyderabad,Desserts,Budget,3.86,1
+R35,Mithai House,Pune,Desserts,Budget,4.0,1
+R36,Green Bowl,Chennai,Healthy,Premium,3.58,3
+R37,Salad Studio,Bengaluru,Healthy,Premium,3.49,3
+R38,Quinoa Kitchen,Mumbai,Healthy,Premium,4.01,3
+R39,Protein Plate,Delhi,Healthy,Premium,3.64,3
+R40,Fit Meal Co,Hyderabad,Healthy,Premium,4.3,3

@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "delay_table",
+  "position": {
+    "x": 20,
+    "y": 360,
+    "z": 33000,
+    "width": 940,
+    "height": 340,
+    "tabOrder": 33000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_delay_cause"
+                    }
+                  },
+                  "Property": "cause_name"
+                }
+              },
+              "queryRef": "dim_delay_cause.cause_name",
+              "nativeQueryRef": "cause_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_delay_cause"
+                    }
+                  },
+                  "Property": "cause_group"
+                }
+              },
+              "queryRef": "dim_delay_cause.cause_group",
+              "nativeQueryRef": "cause_group"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_orders"
+                    }
+                  },
+                  "Property": "Late Orders"
+                }
+              },
+              "queryRef": "fact_orders.Late Orders",
+              "nativeQueryRef": "Late Orders"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_orders"
+                    }
+                  },
+                  "Property": "Avg Extra Minutes When Late"
+                }
+              },
+              "queryRef": "fact_orders.Avg Extra Minutes When Late",
+              "nativeQueryRef": "Avg Extra Minutes When Late"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_orders"
+                    }
+                  },
+                  "Property": "Late Rate %"
+                }
+              },
+              "queryRef": "fact_orders.Late Rate %",
+              "nativeQueryRef": "Late Rate %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Delay cause summary'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

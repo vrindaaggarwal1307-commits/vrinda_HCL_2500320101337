@@ -1,0 +1,1410 @@
+{
+  "q1_restaurant_kpi": [
+    {
+      "restaurant_id": "R32",
+      "restaurant_name": "Sugar Rush",
+      "city": "Mumbai",
+      "cuisine": "Desserts",
+      "valid_deliveries": 156,
+      "avg_delivery_minutes": 30.31,
+      "avg_rating": 4.57,
+      "rating_count": 135,
+      "on_time_rate_pct": 73.72,
+      "revenue": 72359.25
+    },
+    {
+      "restaurant_id": "R12",
+      "restaurant_name": "Golden Dragon",
+      "city": "Chennai",
+      "cuisine": "Chinese",
+      "valid_deliveries": 148,
+      "avg_delivery_minutes": 29.84,
+      "avg_rating": 4.52,
+      "rating_count": 132,
+      "on_time_rate_pct": 78.38,
+      "revenue": 98711.16
+    },
+    {
+      "restaurant_id": "R24",
+      "restaurant_name": "Brick Oven",
+      "city": "Chennai",
+      "cuisine": "Pizza",
+      "valid_deliveries": 160,
+      "avg_delivery_minutes": 29.76,
+      "avg_rating": 4.51,
+      "rating_count": 143,
+      "on_time_rate_pct": 76.25,
+      "revenue": 181653.18
+    },
+    {
+      "restaurant_id": "R06",
+      "restaurant_name": "Dosa Plaza",
+      "city": "Chennai",
+      "cuisine": "South Indian",
+      "valid_deliveries": 181,
+      "avg_delivery_minutes": 31.37,
+      "avg_rating": 4.49,
+      "rating_count": 156,
+      "on_time_rate_pct": 70.72,
+      "revenue": 83742.39
+    },
+    {
+      "restaurant_id": "R23",
+      "restaurant_name": "Crust & Co",
+      "city": "Pune",
+      "cuisine": "Pizza",
+      "valid_deliveries": 148,
+      "avg_delivery_minutes": 30.87,
+      "avg_rating": 4.45,
+      "rating_count": 130,
+      "on_time_rate_pct": 66.89,
+      "revenue": 159196.77
+    },
+    {
+      "restaurant_id": "R14",
+      "restaurant_name": "Noodle Nest",
+      "city": "Mumbai",
+      "cuisine": "Chinese",
+      "valid_deliveries": 134,
+      "avg_delivery_minutes": 29.06,
+      "avg_rating": 4.42,
+      "rating_count": 115,
+      "on_time_rate_pct": 78.36,
+      "revenue": 97921.72
+    },
+    {
+      "restaurant_id": "R03",
+      "restaurant_name": "Tandoor Trail",
+      "city": "Delhi",
+      "cuisine": "North Indian",
+      "valid_deliveries": 144,
+      "avg_delivery_minutes": 29.74,
+      "avg_rating": 4.4,
+      "rating_count": 126,
+      "on_time_rate_pct": 75.0,
+      "revenue": 100194.33
+    },
+    {
+      "restaurant_id": "R21",
+      "restaurant_name": "Napoli Slice",
+      "city": "Delhi",
+      "cuisine": "Pizza",
+      "valid_deliveries": 129,
+      "avg_delivery_minutes": 29.11,
+      "avg_rating": 4.33,
+      "rating_count": 115,
+      "on_time_rate_pct": 78.29,
+      "revenue": 136246.81
+    },
+    {
+      "restaurant_id": "R25",
+      "restaurant_name": "Cheese Wheel",
+      "city": "Bengaluru",
+      "cuisine": "Pizza",
+      "valid_deliveries": 151,
+      "avg_delivery_minutes": 30.75,
+      "avg_rating": 4.31,
+      "rating_count": 134,
+      "on_time_rate_pct": 70.2,
+      "revenue": 154666.26
+    },
+    {
+      "restaurant_id": "R07",
+      "restaurant_name": "Udupi Sagar",
+      "city": "Bengaluru",
+      "cuisine": "South Indian",
+      "valid_deliveries": 139,
+      "avg_delivery_minutes": 29.72,
+      "avg_rating": 4.24,
+      "rating_count": 123,
+      "on_time_rate_pct": 76.26,
+      "revenue": 64052.88
+    },
+    {
+      "restaurant_id": "R19",
+      "restaurant_name": "Potful Biryani",
+      "city": "Bengaluru",
+      "cuisine": "Biryani",
+      "valid_deliveries": 130,
+      "avg_delivery_minutes": 32.91,
+      "avg_rating": 4.21,
+      "rating_count": 116,
+      "on_time_rate_pct": 67.69,
+      "revenue": 93047.87
+    },
+    {
+      "restaurant_id": "R08",
+      "restaurant_name": "Idli Express",
+      "city": "Mumbai",
+      "cuisine": "South Indian",
+      "valid_deliveries": 140,
+      "avg_delivery_minutes": 30.65,
+      "avg_rating": 4.2,
+      "rating_count": 127,
+      "on_time_rate_pct": 73.57,
+      "revenue": 59807.2
+    },
+    {
+      "restaurant_id": "R04",
+      "restaurant_name": "Masala Junction",
+      "city": "Hyderabad",
+      "cuisine": "North Indian",
+      "valid_deliveries": 131,
+      "avg_delivery_minutes": 29.31,
+      "avg_rating": 4.14,
+      "rating_count": 118,
+      "on_time_rate_pct": 78.63,
+      "revenue": 91728.36
+    },
+    {
+      "restaurant_id": "R40",
+      "restaurant_name": "Fit Meal Co",
+      "city": "Hyderabad",
+      "cuisine": "Healthy",
+      "valid_deliveries": 125,
+      "avg_delivery_minutes": 30.21,
+      "avg_rating": 4.13,
+      "rating_count": 109,
+      "on_time_rate_pct": 72.0,
+      "revenue": 133133.48
+    },
+    {
+      "restaurant_id": "R01",
+      "restaurant_name": "Punjabi Tadka",
+      "city": "Bengaluru",
+      "cuisine": "North Indian",
+      "valid_deliveries": 137,
+      "avg_delivery_minutes": 31.34,
+      "avg_rating": 4.12,
+      "rating_count": 125,
+      "on_time_rate_pct": 68.61,
+      "revenue": 94494.47
+    },
+    {
+      "restaurant_id": "R30",
+      "restaurant_name": "Big Bite Burgers",
+      "city": "Chennai",
+      "cuisine": "Burgers",
+      "valid_deliveries": 129,
+      "avg_delivery_minutes": 31.21,
+      "avg_rating": 4.09,
+      "rating_count": 119,
+      "on_time_rate_pct": 69.77,
+      "revenue": 90080.39
+    },
+    {
+      "restaurant_id": "R13",
+      "restaurant_name": "Szechuan Street",
+      "city": "Bengaluru",
+      "cuisine": "Chinese",
+      "valid_deliveries": 142,
+      "avg_delivery_minutes": 30.35,
+      "avg_rating": 4.05,
+      "rating_count": 128,
+      "on_time_rate_pct": 77.46,
+      "revenue": 106508.03
+    },
+    {
+      "restaurant_id": "R31",
+      "restaurant_name": "Sweet Tooth",
+      "city": "Bengaluru",
+      "cuisine": "Desserts",
+      "valid_deliveries": 115,
+      "avg_delivery_minutes": 31.55,
+      "avg_rating": 4.05,
+      "rating_count": 107,
+      "on_time_rate_pct": 70.43,
+      "revenue": 54562.08
+    },
+    {
+      "restaurant_id": "R20",
+      "restaurant_name": "Nawabi Kitchen",
+      "city": "Mumbai",
+      "cuisine": "Biryani",
+      "valid_deliveries": 132,
+      "avg_delivery_minutes": 30.98,
+      "avg_rating": 3.93,
+      "rating_count": 115,
+      "on_time_rate_pct": 69.7,
+      "revenue": 89878.01
+    },
+    {
+      "restaurant_id": "R02",
+      "restaurant_name": "Delhi Darbar",
+      "city": "Mumbai",
+      "cuisine": "North Indian",
+      "valid_deliveries": 114,
+      "avg_delivery_minutes": 31.14,
+      "avg_rating": 3.88,
+      "rating_count": 97,
+      "on_time_rate_pct": 78.95,
+      "revenue": 78193.69
+    },
+    {
+      "restaurant_id": "R17",
+      "restaurant_name": "Biryani Blues",
+      "city": "Pune",
+      "cuisine": "Biryani",
+      "valid_deliveries": 130,
+      "avg_delivery_minutes": 31.92,
+      "avg_rating": 3.87,
+      "rating_count": 120,
+      "on_time_rate_pct": 71.54,
+      "revenue": 97422.97
+    },
+    {
+      "restaurant_id": "R10",
+      "restaurant_name": "Filter Coffee House",
+      "city": "Hyderabad",
+      "cuisine": "South Indian",
+      "valid_deliveries": 109,
+      "avg_delivery_minutes": 29.57,
+      "avg_rating": 3.86,
+      "rating_count": 93,
+      "on_time_rate_pct": 77.98,
+      "revenue": 48594.14
+    },
+    {
+      "restaurant_id": "R27",
+      "restaurant_name": "Patty Palace",
+      "city": "Delhi",
+      "cuisine": "Burgers",
+      "valid_deliveries": 104,
+      "avg_delivery_minutes": 30.6,
+      "avg_rating": 3.86,
+      "rating_count": 93,
+      "on_time_rate_pct": 73.08,
+      "revenue": 70139.55
+    },
+    {
+      "restaurant_id": "R38",
+      "restaurant_name": "Quinoa Kitchen",
+      "city": "Mumbai",
+      "cuisine": "Healthy",
+      "valid_deliveries": 91,
+      "avg_delivery_minutes": 30.58,
+      "avg_rating": 3.84,
+      "rating_count": 82,
+      "on_time_rate_pct": 68.13,
+      "revenue": 94124.33
+    },
+    {
+      "restaurant_id": "R35",
+      "restaurant_name": "Mithai House",
+      "city": "Pune",
+      "cuisine": "Desserts",
+      "valid_deliveries": 123,
+      "avg_delivery_minutes": 30.62,
+      "avg_rating": 3.73,
+      "rating_count": 102,
+      "on_time_rate_pct": 72.36,
+      "revenue": 56909.59
+    },
+    {
+      "restaurant_id": "R11",
+      "restaurant_name": "Wok This Way",
+      "city": "Pune",
+      "cuisine": "Chinese",
+      "valid_deliveries": 114,
+      "avg_delivery_minutes": 30.69,
+      "avg_rating": 3.72,
+      "rating_count": 104,
+      "on_time_rate_pct": 71.93,
+      "revenue": 83503.66
+    },
+    {
+      "restaurant_id": "R15",
+      "restaurant_name": "Chopstick Lane",
+      "city": "Delhi",
+      "cuisine": "Chinese",
+      "valid_deliveries": 114,
+      "avg_delivery_minutes": 30.89,
+      "avg_rating": 3.69,
+      "rating_count": 103,
+      "on_time_rate_pct": 70.18,
+      "revenue": 79000.46
+    },
+    {
+      "restaurant_id": "R34",
+      "restaurant_name": "Frozen Scoop",
+      "city": "Hyderabad",
+      "cuisine": "Desserts",
+      "valid_deliveries": 102,
+      "avg_delivery_minutes": 31.59,
+      "avg_rating": 3.66,
+      "rating_count": 86,
+      "on_time_rate_pct": 69.61,
+      "revenue": 43352.51
+    },
+    {
+      "restaurant_id": "R22",
+      "restaurant_name": "Pizza Piazza",
+      "city": "Hyderabad",
+      "cuisine": "Pizza",
+      "valid_deliveries": 112,
+      "avg_delivery_minutes": 31.65,
+      "avg_rating": 3.59,
+      "rating_count": 101,
+      "on_time_rate_pct": 70.54,
+      "revenue": 111677.97
+    },
+    {
+      "restaurant_id": "R33",
+      "restaurant_name": "Cake Cart",
+      "city": "Delhi",
+      "cuisine": "Desserts",
+      "valid_deliveries": 96,
+      "avg_delivery_minutes": 29.97,
+      "avg_rating": 3.58,
+      "rating_count": 83,
+      "on_time_rate_pct": 76.04,
+      "revenue": 43553.58
+    },
+    {
+      "restaurant_id": "R36",
+      "restaurant_name": "Green Bowl",
+      "city": "Chennai",
+      "cuisine": "Healthy",
+      "valid_deliveries": 68,
+      "avg_delivery_minutes": 29.51,
+      "avg_rating": 3.41,
+      "rating_count": 58,
+      "on_time_rate_pct": 75.0,
+      "revenue": 77466.4
+    },
+    {
+      "restaurant_id": "R39",
+      "restaurant_name": "Protein Plate",
+      "city": "Delhi",
+      "cuisine": "Healthy",
+      "valid_deliveries": 77,
+      "avg_delivery_minutes": 30.34,
+      "avg_rating": 3.41,
+      "rating_count": 71,
+      "on_time_rate_pct": 72.73,
+      "revenue": 76636.46
+    },
+    {
+      "restaurant_id": "R37",
+      "restaurant_name": "Salad Studio",
+      "city": "Bengaluru",
+      "cuisine": "Healthy",
+      "valid_deliveries": 87,
+      "avg_delivery_minutes": 29.39,
+      "avg_rating": 3.36,
+      "rating_count": 75,
+      "on_time_rate_pct": 74.71,
+      "revenue": 90790.14
+    },
+    {
+      "restaurant_id": "R26",
+      "restaurant_name": "Burger Barn",
+      "city": "Mumbai",
+      "cuisine": "Burgers",
+      "valid_deliveries": 82,
+      "avg_delivery_minutes": 30.17,
+      "avg_rating": 3.26,
+      "rating_count": 68,
+      "on_time_rate_pct": 71.95,
+      "revenue": 61113.99
+    },
+    {
+      "restaurant_id": "R29",
+      "restaurant_name": "Smash Stack",
+      "city": "Pune",
+      "cuisine": "Burgers",
+      "valid_deliveries": 80,
+      "avg_delivery_minutes": 30.41,
+      "avg_rating": 3.26,
+      "rating_count": 76,
+      "on_time_rate_pct": 71.25,
+      "revenue": 53091.54
+    },
+    {
+      "restaurant_id": "R16",
+      "restaurant_name": "Hyderabad House",
+      "city": "Hyderabad",
+      "cuisine": "Biryani",
+      "valid_deliveries": 79,
+      "avg_delivery_minutes": 32.41,
+      "avg_rating": 3.23,
+      "rating_count": 69,
+      "on_time_rate_pct": 70.89,
+      "revenue": 50326.46
+    },
+    {
+      "restaurant_id": "R28",
+      "restaurant_name": "Grill & Bun",
+      "city": "Hyderabad",
+      "cuisine": "Burgers",
+      "valid_deliveries": 88,
+      "avg_delivery_minutes": 30.57,
+      "avg_rating": 3.22,
+      "rating_count": 76,
+      "on_time_rate_pct": 70.45,
+      "revenue": 60464.54
+    },
+    {
+      "restaurant_id": "R18",
+      "restaurant_name": "Dum Pukht",
+      "city": "Chennai",
+      "cuisine": "Biryani",
+      "valid_deliveries": 89,
+      "avg_delivery_minutes": 29.89,
+      "avg_rating": 3.19,
+      "rating_count": 77,
+      "on_time_rate_pct": 71.91,
+      "revenue": 66647.03
+    },
+    {
+      "restaurant_id": "R09",
+      "restaurant_name": "Chettinad Corner",
+      "city": "Delhi",
+      "cuisine": "South Indian",
+      "valid_deliveries": 83,
+      "avg_delivery_minutes": 31.81,
+      "avg_rating": 3.19,
+      "rating_count": 73,
+      "on_time_rate_pct": 66.27,
+      "revenue": 36369.82
+    },
+    {
+      "restaurant_id": "R05",
+      "restaurant_name": "Curry Leaf Kitchen",
+      "city": "Pune",
+      "cuisine": "North Indian",
+      "valid_deliveries": 83,
+      "avg_delivery_minutes": 30.72,
+      "avg_rating": 3.14,
+      "rating_count": 79,
+      "on_time_rate_pct": 69.88,
+      "revenue": 54716.79
+    }
+  ],
+  "q2_top10": [
+    {
+      "rank_no": 1,
+      "restaurant_id": "R32",
+      "restaurant_name": "Sugar Rush",
+      "city": "Mumbai",
+      "avg_rating": 4.57,
+      "valid_deliveries": 156,
+      "avg_delivery_minutes": 30.31,
+      "on_time_rate_pct": 73.72
+    },
+    {
+      "rank_no": 2,
+      "restaurant_id": "R12",
+      "restaurant_name": "Golden Dragon",
+      "city": "Chennai",
+      "avg_rating": 4.52,
+      "valid_deliveries": 148,
+      "avg_delivery_minutes": 29.84,
+      "on_time_rate_pct": 78.38
+    },
+    {
+      "rank_no": 3,
+      "restaurant_id": "R24",
+      "restaurant_name": "Brick Oven",
+      "city": "Chennai",
+      "avg_rating": 4.51,
+      "valid_deliveries": 160,
+      "avg_delivery_minutes": 29.76,
+      "on_time_rate_pct": 76.25
+    },
+    {
+      "rank_no": 4,
+      "restaurant_id": "R06",
+      "restaurant_name": "Dosa Plaza",
+      "city": "Chennai",
+      "avg_rating": 4.49,
+      "valid_deliveries": 181,
+      "avg_delivery_minutes": 31.37,
+      "on_time_rate_pct": 70.72
+    },
+    {
+      "rank_no": 5,
+      "restaurant_id": "R23",
+      "restaurant_name": "Crust & Co",
+      "city": "Pune",
+      "avg_rating": 4.45,
+      "valid_deliveries": 148,
+      "avg_delivery_minutes": 30.87,
+      "on_time_rate_pct": 66.89
+    },
+    {
+      "rank_no": 6,
+      "restaurant_id": "R14",
+      "restaurant_name": "Noodle Nest",
+      "city": "Mumbai",
+      "avg_rating": 4.42,
+      "valid_deliveries": 134,
+      "avg_delivery_minutes": 29.06,
+      "on_time_rate_pct": 78.36
+    },
+    {
+      "rank_no": 7,
+      "restaurant_id": "R03",
+      "restaurant_name": "Tandoor Trail",
+      "city": "Delhi",
+      "avg_rating": 4.4,
+      "valid_deliveries": 144,
+      "avg_delivery_minutes": 29.74,
+      "on_time_rate_pct": 75.0
+    },
+    {
+      "rank_no": 8,
+      "restaurant_id": "R21",
+      "restaurant_name": "Napoli Slice",
+      "city": "Delhi",
+      "avg_rating": 4.33,
+      "valid_deliveries": 129,
+      "avg_delivery_minutes": 29.11,
+      "on_time_rate_pct": 78.29
+    },
+    {
+      "rank_no": 9,
+      "restaurant_id": "R25",
+      "restaurant_name": "Cheese Wheel",
+      "city": "Bengaluru",
+      "avg_rating": 4.31,
+      "valid_deliveries": 151,
+      "avg_delivery_minutes": 30.75,
+      "on_time_rate_pct": 70.2
+    },
+    {
+      "rank_no": 10,
+      "restaurant_id": "R07",
+      "restaurant_name": "Udupi Sagar",
+      "city": "Bengaluru",
+      "avg_rating": 4.24,
+      "valid_deliveries": 139,
+      "avg_delivery_minutes": 29.72,
+      "on_time_rate_pct": 76.26
+    }
+  ],
+  "q3_delay_causes": [
+    {
+      "cause_code": "TRAFFIC",
+      "cause_name": "Traffic congestion",
+      "cause_group": "Rider side",
+      "orders": 429,
+      "late_orders": 424,
+      "share_of_late_orders_pct": 33.23,
+      "avg_extra_minutes": 9.88,
+      "avg_delivery_minutes": 38.88
+    },
+    {
+      "cause_code": "RESTAURANT_PREP",
+      "cause_name": "Restaurant preparation delay",
+      "cause_group": "Restaurant side",
+      "orders": 379,
+      "late_orders": 378,
+      "share_of_late_orders_pct": 29.62,
+      "avg_extra_minutes": 12.27,
+      "avg_delivery_minutes": 41.92
+    },
+    {
+      "cause_code": "RIDER_UNAVAILABLE",
+      "cause_name": "Rider not available",
+      "cause_group": "Rider side",
+      "orders": 191,
+      "late_orders": 191,
+      "share_of_late_orders_pct": 14.97,
+      "avg_extra_minutes": 21.94,
+      "avg_delivery_minutes": 51.6
+    },
+    {
+      "cause_code": "WEATHER",
+      "cause_name": "Weather (rain, heat)",
+      "cause_group": "Rider side",
+      "orders": 179,
+      "late_orders": 179,
+      "share_of_late_orders_pct": 14.03,
+      "avg_extra_minutes": 15.75,
+      "avg_delivery_minutes": 44.65
+    },
+    {
+      "cause_code": "ADDRESS_ISSUE",
+      "cause_name": "Wrong or hard-to-find address",
+      "cause_group": "Customer side",
+      "orders": 78,
+      "late_orders": 78,
+      "share_of_late_orders_pct": 6.11,
+      "avg_extra_minutes": 9.28,
+      "avg_delivery_minutes": 37.62
+    },
+    {
+      "cause_code": "PAYMENT_ISSUE",
+      "cause_name": "Payment or app issue",
+      "cause_group": "Platform side",
+      "orders": 40,
+      "late_orders": 26,
+      "share_of_late_orders_pct": 2.04,
+      "avg_extra_minutes": 3.38,
+      "avg_delivery_minutes": 31.75
+    },
+    {
+      "cause_code": "NONE",
+      "cause_name": "No delay",
+      "cause_group": "Not delayed",
+      "orders": 3400,
+      "late_orders": 0,
+      "share_of_late_orders_pct": 0.0,
+      "avg_extra_minutes": NaN,
+      "avg_delivery_minutes": 26.17
+    }
+  ],
+  "q4_monthly_trend": [
+    {
+      "year_month": "2025-01",
+      "orders": 439,
+      "avg_delivery_minutes": 31.35,
+      "on_time_rate_pct": 71.75,
+      "revenue": 318164.47,
+      "prev_month_minutes": NaN,
+      "change_vs_prev": NaN,
+      "delivery_time_3m_avg": 31.35
+    },
+    {
+      "year_month": "2025-02",
+      "orders": 333,
+      "avg_delivery_minutes": 30.15,
+      "on_time_rate_pct": 71.17,
+      "revenue": 255126.37,
+      "prev_month_minutes": 31.35,
+      "change_vs_prev": -1.2,
+      "delivery_time_3m_avg": 30.75
+    },
+    {
+      "year_month": "2025-03",
+      "orders": 409,
+      "avg_delivery_minutes": 30.53,
+      "on_time_rate_pct": 74.08,
+      "revenue": 301635.59,
+      "prev_month_minutes": 30.15,
+      "change_vs_prev": 0.38,
+      "delivery_time_3m_avg": 30.68
+    },
+    {
+      "year_month": "2025-04",
+      "orders": 370,
+      "avg_delivery_minutes": 30.46,
+      "on_time_rate_pct": 75.14,
+      "revenue": 259910.87,
+      "prev_month_minutes": 30.53,
+      "change_vs_prev": -0.07,
+      "delivery_time_3m_avg": 30.38
+    },
+    {
+      "year_month": "2025-05",
+      "orders": 429,
+      "avg_delivery_minutes": 30.44,
+      "on_time_rate_pct": 73.43,
+      "revenue": 303822.24,
+      "prev_month_minutes": 30.46,
+      "change_vs_prev": -0.02,
+      "delivery_time_3m_avg": 30.48
+    },
+    {
+      "year_month": "2025-06",
+      "orders": 357,
+      "avg_delivery_minutes": 30.37,
+      "on_time_rate_pct": 74.23,
+      "revenue": 243027.5,
+      "prev_month_minutes": 30.44,
+      "change_vs_prev": -0.07,
+      "delivery_time_3m_avg": 30.42
+    },
+    {
+      "year_month": "2025-07",
+      "orders": 411,
+      "avg_delivery_minutes": 30.35,
+      "on_time_rate_pct": 70.56,
+      "revenue": 292837.12,
+      "prev_month_minutes": 30.37,
+      "change_vs_prev": -0.02,
+      "delivery_time_3m_avg": 30.39
+    },
+    {
+      "year_month": "2025-08",
+      "orders": 384,
+      "avg_delivery_minutes": 30.74,
+      "on_time_rate_pct": 70.83,
+      "revenue": 286098.3,
+      "prev_month_minutes": 30.35,
+      "change_vs_prev": 0.39,
+      "delivery_time_3m_avg": 30.49
+    },
+    {
+      "year_month": "2025-09",
+      "orders": 421,
+      "avg_delivery_minutes": 31.13,
+      "on_time_rate_pct": 71.5,
+      "revenue": 299140.11,
+      "prev_month_minutes": 30.74,
+      "change_vs_prev": 0.39,
+      "delivery_time_3m_avg": 30.74
+    },
+    {
+      "year_month": "2025-10",
+      "orders": 373,
+      "avg_delivery_minutes": 31.1,
+      "on_time_rate_pct": 71.58,
+      "revenue": 276255.16,
+      "prev_month_minutes": 31.13,
+      "change_vs_prev": -0.03,
+      "delivery_time_3m_avg": 30.99
+    },
+    {
+      "year_month": "2025-11",
+      "orders": 354,
+      "avg_delivery_minutes": 30.12,
+      "on_time_rate_pct": 75.42,
+      "revenue": 250721.02,
+      "prev_month_minutes": 31.1,
+      "change_vs_prev": -0.98,
+      "delivery_time_3m_avg": 30.78
+    },
+    {
+      "year_month": "2025-12",
+      "orders": 416,
+      "avg_delivery_minutes": 30.06,
+      "on_time_rate_pct": 74.52,
+      "revenue": 309341.51,
+      "prev_month_minutes": 30.12,
+      "change_vs_prev": -0.06,
+      "delivery_time_3m_avg": 30.43
+    }
+  ],
+  "q5_city": [
+    {
+      "value": "Bengaluru",
+      "valid_deliveries": 901,
+      "avg_delivery_minutes": 30.9,
+      "avg_rating": 4.09,
+      "on_time_rate_pct": 72.14,
+      "revenue": 658121.73
+    },
+    {
+      "value": "Mumbai",
+      "valid_deliveries": 849,
+      "avg_delivery_minutes": 30.4,
+      "avg_rating": 4.09,
+      "on_time_rate_pct": 73.73,
+      "revenue": 553398.19
+    },
+    {
+      "value": "Chennai",
+      "valid_deliveries": 775,
+      "avg_delivery_minutes": 30.38,
+      "avg_rating": 4.2,
+      "on_time_rate_pct": 73.68,
+      "revenue": 598300.55
+    },
+    {
+      "value": "Delhi",
+      "valid_deliveries": 747,
+      "avg_delivery_minutes": 30.24,
+      "avg_rating": 3.86,
+      "on_time_rate_pct": 73.49,
+      "revenue": 542141.01
+    },
+    {
+      "value": "Hyderabad",
+      "valid_deliveries": 746,
+      "avg_delivery_minutes": 30.64,
+      "avg_rating": 3.75,
+      "on_time_rate_pct": 73.19,
+      "revenue": 539277.46
+    },
+    {
+      "value": "Pune",
+      "valid_deliveries": 678,
+      "avg_delivery_minutes": 30.92,
+      "avg_rating": 3.77,
+      "on_time_rate_pct": 70.5,
+      "revenue": 504841.32
+    }
+  ],
+  "q6_cuisine": [
+    {
+      "value": "Pizza",
+      "valid_deliveries": 700,
+      "avg_delivery_minutes": 30.39,
+      "avg_rating": 4.27,
+      "on_time_rate_pct": 72.43
+    },
+    {
+      "value": "South Indian",
+      "valid_deliveries": 652,
+      "avg_delivery_minutes": 30.62,
+      "avg_rating": 4.1,
+      "on_time_rate_pct": 73.16
+    },
+    {
+      "value": "Chinese",
+      "valid_deliveries": 652,
+      "avg_delivery_minutes": 30.12,
+      "avg_rating": 4.11,
+      "on_time_rate_pct": 75.61
+    },
+    {
+      "value": "North Indian",
+      "valid_deliveries": 609,
+      "avg_delivery_minutes": 30.4,
+      "avg_rating": 4.0,
+      "on_time_rate_pct": 74.38
+    },
+    {
+      "value": "Desserts",
+      "valid_deliveries": 592,
+      "avg_delivery_minutes": 30.78,
+      "avg_rating": 3.98,
+      "on_time_rate_pct": 72.47
+    },
+    {
+      "value": "Biryani",
+      "valid_deliveries": 560,
+      "avg_delivery_minutes": 31.67,
+      "avg_rating": 3.77,
+      "on_time_rate_pct": 70.18
+    },
+    {
+      "value": "Burgers",
+      "valid_deliveries": 483,
+      "avg_delivery_minutes": 30.65,
+      "avg_rating": 3.61,
+      "on_time_rate_pct": 71.22
+    },
+    {
+      "value": "Healthy",
+      "valid_deliveries": 448,
+      "avg_delivery_minutes": 30.04,
+      "avg_rating": 3.69,
+      "on_time_rate_pct": 72.32
+    }
+  ],
+  "q7_hour_weekday": [
+    {
+      "order_hour": 6,
+      "mon": 5,
+      "tue": 6,
+      "wed": 9,
+      "thu": 6,
+      "fri": 8,
+      "sat": 5,
+      "sun": 7,
+      "total_orders": 46
+    },
+    {
+      "order_hour": 7,
+      "mon": 6,
+      "tue": 8,
+      "wed": 8,
+      "thu": 5,
+      "fri": 3,
+      "sat": 3,
+      "sun": 4,
+      "total_orders": 37
+    },
+    {
+      "order_hour": 8,
+      "mon": 20,
+      "tue": 18,
+      "wed": 20,
+      "thu": 12,
+      "fri": 26,
+      "sat": 22,
+      "sun": 13,
+      "total_orders": 131
+    },
+    {
+      "order_hour": 9,
+      "mon": 19,
+      "tue": 24,
+      "wed": 34,
+      "thu": 19,
+      "fri": 26,
+      "sat": 19,
+      "sun": 26,
+      "total_orders": 167
+    },
+    {
+      "order_hour": 10,
+      "mon": 18,
+      "tue": 13,
+      "wed": 14,
+      "thu": 11,
+      "fri": 17,
+      "sat": 17,
+      "sun": 19,
+      "total_orders": 109
+    },
+    {
+      "order_hour": 11,
+      "mon": 36,
+      "tue": 31,
+      "wed": 28,
+      "thu": 34,
+      "fri": 25,
+      "sat": 26,
+      "sun": 29,
+      "total_orders": 209
+    },
+    {
+      "order_hour": 12,
+      "mon": 68,
+      "tue": 66,
+      "wed": 71,
+      "thu": 69,
+      "fri": 69,
+      "sat": 72,
+      "sun": 72,
+      "total_orders": 487
+    },
+    {
+      "order_hour": 13,
+      "mon": 70,
+      "tue": 74,
+      "wed": 76,
+      "thu": 67,
+      "fri": 82,
+      "sat": 87,
+      "sun": 73,
+      "total_orders": 529
+    },
+    {
+      "order_hour": 14,
+      "mon": 49,
+      "tue": 31,
+      "wed": 41,
+      "thu": 36,
+      "fri": 31,
+      "sat": 41,
+      "sun": 30,
+      "total_orders": 259
+    },
+    {
+      "order_hour": 15,
+      "mon": 21,
+      "tue": 29,
+      "wed": 24,
+      "thu": 26,
+      "fri": 23,
+      "sat": 18,
+      "sun": 24,
+      "total_orders": 165
+    },
+    {
+      "order_hour": 16,
+      "mon": 21,
+      "tue": 22,
+      "wed": 16,
+      "thu": 21,
+      "fri": 21,
+      "sat": 16,
+      "sun": 15,
+      "total_orders": 132
+    },
+    {
+      "order_hour": 17,
+      "mon": 32,
+      "tue": 31,
+      "wed": 37,
+      "thu": 42,
+      "fri": 40,
+      "sat": 34,
+      "sun": 30,
+      "total_orders": 246
+    },
+    {
+      "order_hour": 18,
+      "mon": 45,
+      "tue": 51,
+      "wed": 47,
+      "thu": 57,
+      "fri": 49,
+      "sat": 52,
+      "sun": 61,
+      "total_orders": 362
+    },
+    {
+      "order_hour": 19,
+      "mon": 95,
+      "tue": 77,
+      "wed": 87,
+      "thu": 92,
+      "fri": 74,
+      "sat": 76,
+      "sun": 101,
+      "total_orders": 602
+    },
+    {
+      "order_hour": 20,
+      "mon": 65,
+      "tue": 65,
+      "wed": 82,
+      "thu": 79,
+      "fri": 78,
+      "sat": 94,
+      "sun": 73,
+      "total_orders": 536
+    },
+    {
+      "order_hour": 21,
+      "mon": 60,
+      "tue": 42,
+      "wed": 57,
+      "thu": 58,
+      "fri": 49,
+      "sat": 52,
+      "sun": 57,
+      "total_orders": 375
+    },
+    {
+      "order_hour": 22,
+      "mon": 37,
+      "tue": 33,
+      "wed": 32,
+      "thu": 25,
+      "fri": 35,
+      "sat": 34,
+      "sun": 28,
+      "total_orders": 224
+    },
+    {
+      "order_hour": 23,
+      "mon": 11,
+      "tue": 13,
+      "wed": 14,
+      "thu": 8,
+      "fri": 8,
+      "sat": 17,
+      "sun": 9,
+      "total_orders": 80
+    }
+  ],
+  "q8_worst_restaurants": [
+    {
+      "restaurant_name": "Chettinad Corner",
+      "city": "Delhi",
+      "valid_deliveries": 83,
+      "late_orders": 28,
+      "late_rate_pct": 33.73,
+      "avg_delay_when_late": 13.75,
+      "avg_delivery_minutes": 31.81
+    },
+    {
+      "restaurant_name": "Crust & Co",
+      "city": "Pune",
+      "valid_deliveries": 148,
+      "late_orders": 49,
+      "late_rate_pct": 33.11,
+      "avg_delay_when_late": 13.65,
+      "avg_delivery_minutes": 30.87
+    },
+    {
+      "restaurant_name": "Potful Biryani",
+      "city": "Bengaluru",
+      "valid_deliveries": 130,
+      "late_orders": 42,
+      "late_rate_pct": 32.31,
+      "avg_delay_when_late": 15.55,
+      "avg_delivery_minutes": 32.91
+    },
+    {
+      "restaurant_name": "Quinoa Kitchen",
+      "city": "Mumbai",
+      "valid_deliveries": 91,
+      "late_orders": 29,
+      "late_rate_pct": 31.87,
+      "avg_delay_when_late": 12.0,
+      "avg_delivery_minutes": 30.58
+    },
+    {
+      "restaurant_name": "Punjabi Tadka",
+      "city": "Bengaluru",
+      "valid_deliveries": 137,
+      "late_orders": 43,
+      "late_rate_pct": 31.39,
+      "avg_delay_when_late": 14.19,
+      "avg_delivery_minutes": 31.34
+    },
+    {
+      "restaurant_name": "Frozen Scoop",
+      "city": "Hyderabad",
+      "valid_deliveries": 102,
+      "late_orders": 31,
+      "late_rate_pct": 30.39,
+      "avg_delay_when_late": 13.03,
+      "avg_delivery_minutes": 31.59
+    },
+    {
+      "restaurant_name": "Nawabi Kitchen",
+      "city": "Mumbai",
+      "valid_deliveries": 132,
+      "late_orders": 40,
+      "late_rate_pct": 30.3,
+      "avg_delay_when_late": 13.43,
+      "avg_delivery_minutes": 30.98
+    },
+    {
+      "restaurant_name": "Big Bite Burgers",
+      "city": "Chennai",
+      "valid_deliveries": 129,
+      "late_orders": 39,
+      "late_rate_pct": 30.23,
+      "avg_delay_when_late": 13.85,
+      "avg_delivery_minutes": 31.21
+    },
+    {
+      "restaurant_name": "Curry Leaf Kitchen",
+      "city": "Pune",
+      "valid_deliveries": 83,
+      "late_orders": 25,
+      "late_rate_pct": 30.12,
+      "avg_delay_when_late": 12.64,
+      "avg_delivery_minutes": 30.72
+    },
+    {
+      "restaurant_name": "Chopstick Lane",
+      "city": "Delhi",
+      "valid_deliveries": 114,
+      "late_orders": 34,
+      "late_rate_pct": 29.82,
+      "avg_delay_when_late": 13.97,
+      "avg_delivery_minutes": 30.89
+    }
+  ],
+  "q13_kpi_cards": [
+    {
+      "total_orders": 4970,
+      "cancelled_orders": 57,
+      "cancellation_rate_pct": 1.15,
+      "valid_deliveries": 4696,
+      "avg_delivery_minutes": 30.58,
+      "on_time_rate_pct": 72.83,
+      "avg_rating": 3.97,
+      "gmv": 3396080.26
+    }
+  ],
+  "q10_raw_vs_clean": [
+    {
+      "raw_rows": 5145,
+      "raw_distinct_order_id": 5000,
+      "duplicate_rows": 145,
+      "bad_timestamps": 17,
+      "very_long_deliveries": 181,
+      "bad_order_values": 41,
+      "missing_rating_delivered": 562,
+      "fact_rows": 4970,
+      "valid_deliveries": 4696,
+      "rated_orders": 4356
+    }
+  ],
+  "q11_duplicate_detail": [
+    {
+      "order_id": "ORD104966",
+      "copies": 2,
+      "min_value": 2206.44,
+      "max_value": 2206.44,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104866",
+      "copies": 2,
+      "min_value": 420.33,
+      "max_value": 420.33,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104851",
+      "copies": 2,
+      "min_value": 1066.37,
+      "max_value": 1184.86,
+      "duplicate_type": "conflicting copy"
+    },
+    {
+      "order_id": "ORD104842",
+      "copies": 2,
+      "min_value": 630.25,
+      "max_value": 630.25,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104797",
+      "copies": 2,
+      "min_value": 1680.3,
+      "max_value": 1680.3,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104767",
+      "copies": 2,
+      "min_value": 1026.23,
+      "max_value": 1026.23,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104740",
+      "copies": 2,
+      "min_value": 375.3,
+      "max_value": 375.3,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104724",
+      "copies": 2,
+      "min_value": 1371.77,
+      "max_value": 1371.77,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104684",
+      "copies": 2,
+      "min_value": 691.88,
+      "max_value": 691.88,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104641",
+      "copies": 2,
+      "min_value": 767.85,
+      "max_value": 853.17,
+      "duplicate_type": "conflicting copy"
+    },
+    {
+      "order_id": "ORD104635",
+      "copies": 2,
+      "min_value": 681.63,
+      "max_value": 681.63,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104628",
+      "copies": 2,
+      "min_value": 410.62,
+      "max_value": 410.62,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104621",
+      "copies": 2,
+      "min_value": 1356.17,
+      "max_value": 1506.86,
+      "duplicate_type": "conflicting copy"
+    },
+    {
+      "order_id": "ORD104615",
+      "copies": 2,
+      "min_value": 1125.06,
+      "max_value": 1125.06,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104568",
+      "copies": 2,
+      "min_value": 176.79,
+      "max_value": 196.43,
+      "duplicate_type": "conflicting copy"
+    },
+    {
+      "order_id": "ORD104524",
+      "copies": 2,
+      "min_value": 582.85,
+      "max_value": 582.85,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104439",
+      "copies": 2,
+      "min_value": 374.74,
+      "max_value": 374.74,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104395",
+      "copies": 2,
+      "min_value": 318.65,
+      "max_value": 318.65,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104315",
+      "copies": 2,
+      "min_value": -199.0,
+      "max_value": -199.0,
+      "duplicate_type": "exact copy"
+    },
+    {
+      "order_id": "ORD104276",
+      "copies": 2,
+      "min_value": 914.78,
+      "max_value": 1016.42,
+      "duplicate_type": "conflicting copy"
+    }
+  ],
+  "q12_rating_coverage": [
+    {
+      "restaurant_name": "Burger Barn",
+      "valid_deliveries": 82,
+      "rated_orders": 68,
+      "rating_coverage_pct": 82.93
+    },
+    {
+      "restaurant_name": "Mithai House",
+      "valid_deliveries": 123,
+      "rated_orders": 102,
+      "rating_coverage_pct": 82.93
+    },
+    {
+      "restaurant_name": "Frozen Scoop",
+      "valid_deliveries": 102,
+      "rated_orders": 86,
+      "rating_coverage_pct": 84.31
+    },
+    {
+      "restaurant_name": "Delhi Darbar",
+      "valid_deliveries": 114,
+      "rated_orders": 97,
+      "rating_coverage_pct": 85.09
+    },
+    {
+      "restaurant_name": "Green Bowl",
+      "valid_deliveries": 68,
+      "rated_orders": 58,
+      "rating_coverage_pct": 85.29
+    },
+    {
+      "restaurant_name": "Filter Coffee House",
+      "valid_deliveries": 109,
+      "rated_orders": 93,
+      "rating_coverage_pct": 85.32
+    },
+    {
+      "restaurant_name": "Noodle Nest",
+      "valid_deliveries": 134,
+      "rated_orders": 115,
+      "rating_coverage_pct": 85.82
+    },
+    {
+      "restaurant_name": "Dosa Plaza",
+      "valid_deliveries": 181,
+      "rated_orders": 156,
+      "rating_coverage_pct": 86.19
+    },
+    {
+      "restaurant_name": "Salad Studio",
+      "valid_deliveries": 87,
+      "rated_orders": 75,
+      "rating_coverage_pct": 86.21
+    },
+    {
+      "restaurant_name": "Grill & Bun",
+      "valid_deliveries": 88,
+      "rated_orders": 76,
+      "rating_coverage_pct": 86.36
+    }
+  ]
+}

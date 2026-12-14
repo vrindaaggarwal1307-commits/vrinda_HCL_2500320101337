@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Power BI local cache
+.pbi/
+*.pbix~
+~*.pbip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Oracle load logs
+sql/load/*.log
+sql/load/*.bad
+sql/load/*.discard

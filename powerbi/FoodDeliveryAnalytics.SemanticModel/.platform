@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "FoodDeliveryAnalytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8d3f7a10-4c6b-4e21-9a11-6f2b7c9d0e11"
+  }
+}

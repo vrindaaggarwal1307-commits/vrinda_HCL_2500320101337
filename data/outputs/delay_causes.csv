@@ -1,0 +1,8 @@
+cause_code,cause_name,cause_group,orders,late_orders,share_of_late_orders_pct,avg_extra_minutes,avg_delivery_minutes,extra_minutes_total,share_of_extra_minutes_pct
+TRAFFIC,Traffic congestion,Rider side,429,424,33.23,9.88,38.88,4189.0,25.16
+RESTAURANT_PREP,Restaurant preparation delay,Restaurant side,379,378,29.62,12.27,41.92,4638.0,27.86
+RIDER_UNAVAILABLE,Rider not available,Rider side,191,191,14.97,21.94,51.6,4191.0,25.17
+WEATHER,"Weather (rain, heat)",Rider side,179,179,14.03,15.75,44.65,2819.0,16.93
+ADDRESS_ISSUE,Wrong or hard-to-find address,Customer side,78,78,6.11,9.28,37.62,724.0,4.35
+PAYMENT_ISSUE,Payment or app issue,Platform side,40,26,2.04,3.38,31.75,88.0,0.53
+NONE,No delay,Not delayed,3400,0,0.0,0.0,26.17,0.0,0.0

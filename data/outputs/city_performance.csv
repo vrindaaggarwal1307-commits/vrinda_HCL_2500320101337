@@ -1,0 +1,7 @@
+city,orders,avg_delivery_minutes,avg_rating,on_time_rate_pct,revenue
+Bengaluru,901,30.9,4.09,72.14,658121.73
+Mumbai,849,30.4,4.09,73.73,553398.19
+Chennai,775,30.38,4.2,73.68,598300.55
+Delhi,747,30.24,3.86,73.49,542141.01
+Hyderabad,746,30.64,3.75,73.19,539277.46
+Pune,678,30.92,3.77,70.5,504841.32

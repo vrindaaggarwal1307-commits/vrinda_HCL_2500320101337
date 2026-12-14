@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "delay_slicer_group",
+  "position": {
+    "x": 980,
+    "y": 20,
+    "z": 31000,
+    "height": 160,
+    "width": 280,
+    "tabOrder": 31000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_delay_cause"
+                    }
+                  },
+                  "Property": "cause_group"
+                }
+              },
+              "queryRef": "dim_delay_cause.cause_group",
+              "nativeQueryRef": "cause_group",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cause group'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "83c94b6c5ddbd174a551",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_delay_cause"
+              }
+            },
+            "Property": "cause_group"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

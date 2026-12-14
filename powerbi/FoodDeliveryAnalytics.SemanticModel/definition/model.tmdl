@@ -1,0 +1,22 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["fact_orders","dim_restaurant","dim_customer","dim_date","dim_delay_cause"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fact_orders
+ref table dim_restaurant
+ref table dim_customer
+ref table dim_date
+ref table dim_delay_cause
+ref table DateTableTemplate_e296cbd4-cd79-4e9d-9f88-029caa306c1f
+ref table LocalDateTable_60df9507-0ea4-40d7-8fc3-2e9721e1af0a
+

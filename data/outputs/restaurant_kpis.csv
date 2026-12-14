@@ -1,0 +1,41 @@
+restaurant_id,restaurant_name,city,cuisine,price_band,total_orders,valid_deliveries,cancelled_orders,avg_delivery_minutes,p90_delivery_minutes,avg_rating,rating_count,on_time_rate_pct,late_rate_pct,revenue,avg_order_value,delay_cause_top,speed_score,rating_score,service_score,order_volume_score,service_rank
+R12,Golden Dragon,Chennai,Chinese,Mid,155,148,3,29.84,42.0,4.52,132,78.38,21.62,98711.16,666.97,Restaurant preparation delay,90.32,88.0,85.1,81.77,1
+R14,Noodle Nest,Mumbai,Chinese,Mid,143,134,2,29.06,39.7,4.42,115,78.36,21.64,97921.72,730.76,Restaurant preparation delay,91.88,85.5,84.28,74.03,2
+R24,Brick Oven,Chennai,Pizza,Premium,172,160,0,29.76,41.1,4.51,143,76.25,23.75,181653.18,1135.33,Restaurant preparation delay,90.48,87.75,84.27,88.4,3
+R32,Sugar Rush,Mumbai,Desserts,Budget,165,156,2,30.31,45.0,4.57,135,73.72,26.28,72359.25,463.84,Traffic congestion,89.38,89.25,83.84,86.19,4
+R21,Napoli Slice,Delhi,Pizza,Premium,139,129,2,29.11,42.0,4.33,115,78.29,21.71,136246.81,1056.18,Traffic congestion,91.78,83.25,83.22,71.27,5
+R03,Tandoor Trail,Delhi,North Indian,Mid,152,144,0,29.74,45.0,4.4,126,75.0,25.0,100194.33,695.79,Traffic congestion,90.52,85.0,82.6,79.56,6
+R06,Dosa Plaza,Chennai,South Indian,Budget,190,181,4,31.37,47.0,4.49,156,70.72,29.28,83742.39,462.67,Traffic congestion,87.26,87.25,81.47,100.0,7
+R07,Udupi Sagar,Bengaluru,South Indian,Budget,145,139,0,29.72,44.2,4.24,123,76.26,23.74,64052.88,460.81,Traffic congestion,90.56,81.0,81.25,76.8,8
+R04,Masala Junction,Hyderabad,North Indian,Mid,138,131,2,29.31,40.0,4.14,118,78.63,21.37,91728.36,700.22,Traffic congestion,91.38,78.5,81.12,72.38,9
+R23,Crust & Co,Pune,Pizza,Premium,162,148,6,30.87,45.0,4.45,130,66.89,33.11,159196.77,1075.65,Traffic congestion,88.26,86.25,79.88,81.77,10
+R25,Cheese Wheel,Bengaluru,Pizza,Premium,156,151,0,30.75,45.0,4.31,134,70.2,29.8,154666.26,1024.28,Restaurant preparation delay,88.5,82.75,79.51,83.43,11
+R08,Idli Express,Mumbai,South Indian,Budget,147,140,2,30.65,48.1,4.2,127,73.57,26.43,59807.2,427.19,Restaurant preparation delay,88.7,80.0,79.49,77.35,12
+R13,Szechuan Street,Bengaluru,Chinese,Mid,148,142,1,30.35,42.0,4.05,128,77.46,22.54,106508.03,750.06,Traffic congestion,89.3,76.25,79.28,78.45,13
+R40,Fit Meal Co,Hyderabad,Healthy,Premium,130,125,1,30.21,40.6,4.13,109,72.0,28.0,133133.48,1065.07,Traffic congestion,89.58,78.25,78.33,69.06,14
+R10,Filter Coffee House,Hyderabad,South Indian,Budget,120,109,3,29.57,43.6,3.86,93,77.98,22.02,48594.14,445.82,Traffic congestion,90.86,71.5,77.64,60.22,15
+R02,Delhi Darbar,Mumbai,North Indian,Mid,117,114,2,31.14,43.7,3.88,97,78.95,21.05,78193.69,685.91,Traffic congestion,87.72,72.0,77.58,62.98,16
+R30,Big Bite Burgers,Chennai,Burgers,Mid,138,129,3,31.21,45.0,4.09,119,69.77,30.23,90080.39,698.3,Traffic congestion,87.58,77.25,76.7,71.27,17
+R19,Potful Biryani,Bengaluru,Biryani,Mid,138,130,4,32.91,48.1,4.21,116,67.69,32.31,93047.87,715.75,Restaurant preparation delay,84.18,80.25,76.64,71.82,18
+R01,Punjabi Tadka,Bengaluru,North Indian,Mid,145,137,1,31.34,45.4,4.12,125,68.61,31.39,94494.47,689.74,Traffic congestion,87.32,78.0,76.58,75.69,19
+R31,Sweet Tooth,Bengaluru,Desserts,Budget,122,115,1,31.55,46.0,4.05,107,70.43,29.57,54562.08,474.45,Traffic congestion,86.9,76.25,76.34,63.54,20
+R27,Patty Palace,Delhi,Burgers,Mid,112,104,0,30.6,45.0,3.86,93,73.08,26.92,70139.55,674.42,Traffic congestion,88.8,71.5,75.51,57.46,21
+R20,Nawabi Kitchen,Mumbai,Biryani,Mid,141,132,1,30.98,44.0,3.93,115,69.7,30.3,89878.01,680.89,Restaurant preparation delay,88.04,73.25,74.97,72.93,22
+R17,Biryani Blues,Pune,Biryani,Mid,134,130,0,31.92,46.0,3.87,120,71.54,28.46,97422.97,749.41,Traffic congestion,86.16,71.75,74.56,71.82,23
+R35,Mithai House,Pune,Desserts,Budget,126,123,0,30.62,42.0,3.73,102,72.36,27.64,56909.59,462.68,Traffic congestion,88.76,68.25,73.79,67.96,24
+R33,Cake Cart,Delhi,Desserts,Budget,100,96,1,29.97,43.5,3.58,83,76.04,23.96,43553.58,453.68,Restaurant preparation delay,90.06,64.5,73.65,53.04,25
+R38,Quinoa Kitchen,Mumbai,Healthy,Premium,97,91,1,30.58,46.0,3.84,82,68.13,31.87,94124.33,1034.33,Traffic congestion,88.84,71.0,73.56,50.28,26
+R11,Wok This Way,Pune,Chinese,Mid,121,114,2,30.69,42.7,3.72,104,71.93,28.07,83503.66,732.49,Traffic congestion,88.62,68.0,73.5,62.98,27
+R15,Chopstick Lane,Delhi,Chinese,Mid,116,114,0,30.89,45.1,3.69,103,70.18,29.82,79000.46,692.99,Traffic congestion,88.22,67.25,72.47,62.98,28
+R34,Frozen Scoop,Hyderabad,Desserts,Budget,108,102,0,31.59,48.0,3.66,86,69.61,30.39,43352.51,425.02,Restaurant preparation delay,86.82,66.5,71.65,56.35,29
+R36,Green Bowl,Chennai,Healthy,Premium,74,68,2,29.51,41.3,3.41,58,75.0,25.0,77466.4,1139.21,Traffic congestion,90.98,60.25,71.56,37.57,30
+R22,Pizza Piazza,Hyderabad,Pizza,Premium,122,112,2,31.65,45.0,3.59,101,70.54,29.46,111677.97,997.12,Restaurant preparation delay,86.7,64.75,71.17,61.88,31
+R37,Salad Studio,Bengaluru,Healthy,Premium,93,87,1,29.39,42.4,3.36,75,74.71,25.29,90790.14,1043.56,Traffic congestion,91.22,59.0,70.94,48.07,32
+R39,Protein Plate,Delhi,Healthy,Premium,89,77,2,30.34,42.2,3.41,71,72.73,27.27,76636.46,995.28,Restaurant preparation delay,89.32,60.25,70.43,42.54,33
+R26,Burger Barn,Mumbai,Burgers,Mid,87,82,0,30.17,42.0,3.26,68,71.95,28.05,61113.99,745.29,Traffic congestion,89.66,56.5,68.54,45.3,34
+R29,Smash Stack,Pune,Burgers,Mid,87,80,2,30.41,44.6,3.26,76,71.25,28.75,53091.54,663.64,Rider not available,89.18,56.5,68.2,44.2,35
+R18,Dum Pukht,Chennai,Biryani,Mid,91,89,1,29.89,41.0,3.19,77,71.91,28.09,66647.03,748.84,Restaurant preparation delay,90.22,54.75,67.85,49.17,36
+R28,Grill & Bun,Hyderabad,Burgers,Mid,95,88,2,30.57,47.3,3.22,76,70.45,29.55,60464.54,687.1,Restaurant preparation delay,88.86,55.5,67.4,48.62,37
+R16,Hyderabad House,Hyderabad,Biryani,Mid,81,79,1,32.41,45.2,3.23,69,70.89,29.11,50326.46,637.04,Traffic congestion,85.18,55.75,66.94,43.65,38
+R05,Curry Leaf Kitchen,Pune,North Indian,Mid,85,83,0,30.72,41.8,3.14,79,69.88,30.12,54716.79,659.24,Restaurant preparation delay,88.56,53.5,66.24,45.86,39
+R09,Chettinad Corner,Delhi,South Indian,Budget,89,83,0,31.81,45.6,3.19,73,66.27,33.73,36369.82,438.19,Traffic congestion,86.38,54.75,65.11,45.86,40

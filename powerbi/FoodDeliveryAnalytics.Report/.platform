@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "FoodDeliveryAnalytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a4c1e7b2-5d38-4f60-8c1e-2b7d9a0f3c55"
+  }
+}

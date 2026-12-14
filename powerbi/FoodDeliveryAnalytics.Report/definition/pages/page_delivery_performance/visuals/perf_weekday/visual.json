@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "perf_weekday",
+  "position": {
+    "x": 20,
+    "y": 440,
+    "z": 27000,
+    "width": 620,
+    "height": 260,
+    "tabOrder": 27000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_orders"
+                    }
+                  },
+                  "Property": "order_weekday"
+                }
+              },
+              "queryRef": "fact_orders.order_weekday",
+              "nativeQueryRef": "order_weekday",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_orders"
+                    }
+                  },
+                  "Property": "Avg Delivery Minutes"
+                }
+              },
+              "queryRef": "fact_orders.Avg Delivery Minutes",
+              "nativeQueryRef": "Avg Delivery Minutes"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Average delivery minutes by weekday'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "perf_kpi_2",
+  "position": {
+    "x": 520,
+    "y": 20,
+    "z": 22000,
+    "width": 240,
+    "height": 96,
+    "tabOrder": 22000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_orders"
+                    }
+                  },
+                  "Property": "P90 Delivery Minutes"
+                }
+              },
+              "queryRef": "fact_orders.P90 Delivery Minutes",
+              "nativeQueryRef": "P90 Delivery Minutes"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'P90 Delivery Minutes'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

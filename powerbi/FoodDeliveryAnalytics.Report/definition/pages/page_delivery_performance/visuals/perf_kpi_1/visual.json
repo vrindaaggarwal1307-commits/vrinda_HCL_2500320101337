@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "perf_kpi_1",
+  "position": {
+    "x": 268,
+    "y": 20,
+    "z": 21000,
+    "width": 240,
+    "height": 96,
+    "tabOrder": 21000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_orders"
+                    }
+                  },
+                  "Property": "Median Delivery Minutes"
+                }
+              },
+              "queryRef": "fact_orders.Median Delivery Minutes",
+              "nativeQueryRef": "Median Delivery Minutes"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Median Delivery Minutes'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

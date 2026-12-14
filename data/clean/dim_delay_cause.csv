@@ -1,0 +1,9 @@
+cause_code,cause_name,cause_group
+NONE,No delay,Not delayed
+TRAFFIC,Traffic congestion,Rider side
+WEATHER,"Weather (rain, heat)",Rider side
+RESTAURANT_PREP,Restaurant preparation delay,Restaurant side
+RIDER_UNAVAILABLE,Rider not available,Rider side
+ADDRESS_ISSUE,Wrong or hard-to-find address,Customer side
+PAYMENT_ISSUE,Payment or app issue,Platform side
+CANCELLED,Order cancelled,Cancelled
